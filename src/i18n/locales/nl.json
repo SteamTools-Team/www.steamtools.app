@@ -3,7 +3,6 @@
   "description": "Download SteamTools, de gratis Steam-toolkit met game-fixes, Lua/Manifest-provider, depot-manifestupdates en draagbare builds. Ondersteunt meer dan 150.000 games.",
   "tagline": "De gratis Steam-toolkit: game-fixes, Lua/Manifest-provider, depot-manifesten en draagbare builds — alles in één.",
   "download": "Downloaden",
-  "installer": "Downloaden — Installer",
   "verified": "Geverifieerd",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "Word lid van de SteamTools Discord",
   "discordText": "Discord",
   "navFeatures": "Functies",
-  "featuresTitle": "Alles wat je nodig hebt. Niets meer.",
   "platformsTitle": "Download voor jouw systeem.",
   "recommended": "Aanbevolen voor jou",
   "versionLabel": "Versie",
@@ -80,5 +78,81 @@
       "q": "Hoe krijg ik hulp of meld ik een bug?",
       "a": "Word lid van de SteamTools-Discord om hulp te krijgen, bugs te melden en updates te volgen."
     }
-  ]
+  ],
+  "heroTitle": "Voeg elke game toe aan Steam.",
+  "heroTitleMuted": "Fix hem, update hem en houd hem draaiende.",
+  "downloadFor": "Downloaden voor {os}",
+  "otherPlatforms": "Andere platforms",
+  "heroToastTitle": "Toegevoegd aan je bibliotheek",
+  "heroToastText": "Herstart Steam om de download te starten",
+  "tourTitle": "Eén venster voor je hele bibliotheek.",
+  "tourTitleMuted": "Elke tool precies waar je hem zoekt.",
+  "tour": [
+    {
+      "title": "Blader door de catalogus",
+      "text": "Zoek elke game die SteamTools kan toevoegen, met artwork, details en één Installeren-knop."
+    },
+    {
+      "title": "Je geïnstalleerde games",
+      "text": "Zie alles wat je hebt toegevoegd. Werk een game bij als er nieuwe manifests zijn, of verwijder hem met één klik."
+    },
+    {
+      "title": "Game-fixes",
+      "text": "Fixes met één klik voor duizenden Steam-titels, regelmatig bijgewerkt."
+    },
+    {
+      "title": "Prestaties",
+      "text": "Open elke game op je account en beheer de prestaties."
+    },
+    {
+      "title": "Steam-reparatie",
+      "text": "Wist caches, herstelt kapotte mappen en herstart Steam, en laat elke stap live zien."
+    }
+  ],
+  "installTitle": "Plak een link.",
+  "installTitleMuted": "SteamTools doet de rest.",
+  "installSteps": [
+    {
+      "title": "Plak een AppID of storelink",
+      "text": "Storelinks, steam://-links en losse AppID's werken allemaal."
+    },
+    {
+      "title": "Manifests worden opgehaald",
+      "text": "SteamTools haalt het Lua-script en de depot-manifests op bij zijn providers."
+    },
+    {
+      "title": "Herstart Steam",
+      "text": "De game staat in je bibliotheek, klaar om te downloaden zoals elke andere."
+    }
+  ],
+  "demoTitle": "Game installeren",
+  "demoField": "AppID of Steam-storelink",
+  "demoButton": "Installeren",
+  "demoSteps": [
+    "Game opzoeken",
+    "Manifests ophalen",
+    "Bestanden installeren",
+    "Steam herstarten"
+  ],
+  "demoDone": "Toegevoegd aan je bibliotheek",
+  "alsoTitle": "Klein, snel en van jou.",
+  "alsoTitleMuted": "De details die het verschil maken.",
+  "also": [
+    {
+      "title": "Diagnose",
+      "text": "Controleert de bestanden, mappen, gebruikers, processen en schijf van Steam en vertelt je wat er mis is."
+    },
+    {
+      "title": "Jouw stijl",
+      "text": "Een doorschijnend venster, meerdere accentkleuren, een compacte modus en animaties die je kunt uitzetten."
+    }
+  ],
+  "downloadTitleMuted": "Gratis. Draagbaar. Onder {limit} MB.",
+  "hostedOnGithub": "Builds worden gehost op GitHub",
+  "faqHelp": "Kom je er niet uit? Vraag het op Discord.",
+  "ctaTitle": "Klaar wanneer Steam dat is.",
+  "ctaText": "Gratis voor Windows en Linux.",
+  "footProduct": "Product",
+  "footCommunity": "Community",
+  "footLanguage": "Taal"
 }

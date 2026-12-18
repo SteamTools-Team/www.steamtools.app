@@ -3,12 +3,11 @@
   "description": "Descarga SteamTools, el kit gratuito de Steam para correcciones de juegos, proveedor de Lua/Manifest, actualizaciones de manifiestos y builds portátiles. Compatible con más de 150.000 juegos.",
   "tagline": "El kit gratuito de Steam: correcciones de juegos, proveedor de Lua/Manifest, manifiestos de depósito y builds portátiles — todo en uno.",
   "download": "Descargar",
-  "installer": "Descargar — Instalador",
   "verified": "Verificado",
   "sizeUnit": "MB",
   "stats": [
     {
-      "value": "150,000+",
+      "value": "150.000+",
       "label": " juegos compatibles"
     },
     {
@@ -39,7 +38,6 @@
   "discordLabel": "Únete al Discord de SteamTools",
   "discordText": "Discord",
   "navFeatures": "Funciones",
-  "featuresTitle": "Todo lo que necesitas. Nada que sobre.",
   "platformsTitle": "Descarga para tu sistema.",
   "recommended": "Recomendado para ti",
   "versionLabel": "Versión",
@@ -80,5 +78,81 @@
       "q": "¿Cómo obtengo ayuda o reporto un error?",
       "a": "Únete al Discord de SteamTools para obtener ayuda, reportar errores y seguir las novedades."
     }
-  ]
+  ],
+  "heroTitle": "Añade cualquier juego a Steam.",
+  "heroTitleMuted": "Arréglalo, actualízalo y mantenlo en marcha.",
+  "downloadFor": "Descargar para {os}",
+  "otherPlatforms": "Otras plataformas",
+  "heroToastTitle": "Añadido a tu biblioteca",
+  "heroToastText": "Reinicia Steam para empezar la descarga",
+  "tourTitle": "Una ventana para toda tu biblioteca.",
+  "tourTitleMuted": "Cada herramienta, justo donde la buscas.",
+  "tour": [
+    {
+      "title": "Explora el catálogo",
+      "text": "Busca cualquier juego que SteamTools pueda añadir, con su arte, sus detalles y un único botón Instalar."
+    },
+    {
+      "title": "Tus juegos instalados",
+      "text": "Ve todo lo que has añadido. Actualiza un juego cuando lleguen nuevos manifiestos o elimínalo con un clic."
+    },
+    {
+      "title": "Correcciones de juegos",
+      "text": "Correcciones con un clic para miles de juegos de Steam, actualizadas regularmente."
+    },
+    {
+      "title": "Logros",
+      "text": "Abre cualquier juego de tu cuenta y gestiona sus logros."
+    },
+    {
+      "title": "Reparación de Steam",
+      "text": "Limpia cachés, restablece carpetas dañadas y reinicia Steam, mostrando cada paso mientras se ejecuta."
+    }
+  ],
+  "installTitle": "Pega un enlace.",
+  "installTitleMuted": "SteamTools hace el resto.",
+  "installSteps": [
+    {
+      "title": "Pega un AppID o un enlace de la tienda",
+      "text": "Funcionan los enlaces de la tienda, los enlaces steam:// y los AppID a secas."
+    },
+    {
+      "title": "Se obtienen los manifiestos",
+      "text": "SteamTools descarga el script Lua y los manifiestos de depósitos de sus proveedores."
+    },
+    {
+      "title": "Reinicia Steam",
+      "text": "El juego ya está en tu biblioteca, listo para descargarse como cualquier otro."
+    }
+  ],
+  "demoTitle": "Instalar un juego",
+  "demoField": "AppID o enlace de la tienda de Steam",
+  "demoButton": "Instalar",
+  "demoSteps": [
+    "Buscando el juego",
+    "Obteniendo manifiestos",
+    "Instalando archivos",
+    "Reiniciando Steam"
+  ],
+  "demoDone": "Añadido a tu biblioteca",
+  "alsoTitle": "Ligero, rápido y tuyo.",
+  "alsoTitleMuted": "Los detalles que marcan la diferencia.",
+  "also": [
+    {
+      "title": "Diagnóstico",
+      "text": "Revisa los archivos, carpetas, usuarios, procesos y disco de Steam, y te dice qué falla."
+    },
+    {
+      "title": "Tu estilo",
+      "text": "Una ventana translúcida, varios colores de acento, modo compacto y animaciones que puedes desactivar."
+    }
+  ],
+  "downloadTitleMuted": "Gratis. Portátil. Menos de {limit} MB.",
+  "hostedOnGithub": "Los builds están alojados en GitHub",
+  "faqHelp": "¿Sigues atascado? Pregunta en Discord.",
+  "ctaTitle": "Listo cuando Steam lo esté.",
+  "ctaText": "Gratis para Windows y Linux.",
+  "footProduct": "Producto",
+  "footCommunity": "Comunidad",
+  "footLanguage": "Idioma"
 }

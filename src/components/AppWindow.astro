@@ -1,0 +1,36 @@
+---
+/**
+ * A real SteamTools window: a screenshot of the app at 2x, framed the way the
+ * app is framed on the desktop (14px corners, hairline ring, one soft shadow).
+ * Every product shot on the site goes through this component. WebP only:
+ * AVIF came out heavier than WebP for these flat UI screenshots.
+ */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  /** Hero shot: loaded eagerly with high priority */
+  priority?: boolean;
+  /** Rendered width hint for the browser, e.g. "(min-width: 1240px) 1200px, 100vw" */
+  sizes?: string;
+  class?: string;
+}
+
+const { src, alt, priority = false, sizes = '(min-width: 1240px) 1200px, (min-width: 761px) 100vw, 170vw', class: cls } = Astro.props;
+---
+<figure class:list={['app-window', cls]}>
+  <Image
+    src={src}
+    alt={alt}
+    format="webp"
+    quality={82}
+    widths={[640, 960, 1280, 1920, 2560]}
+    sizes={sizes}
+    loading={priority ? 'eager' : 'lazy'}
+    fetchpriority={priority ? 'high' : 'auto'}
+    decoding="async"
+  />
+  <slot />
+</figure>

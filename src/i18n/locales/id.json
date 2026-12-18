@@ -3,7 +3,6 @@
   "description": "Unduh SteamTools, toolkit Steam gratis dengan perbaikan game, penyedia Lua/Manifest, pembaruan manifest depot, dan build portabel. Mendukung 150.000+ game.",
   "tagline": "Toolkit Steam gratis: perbaikan game, penyedia Lua/Manifest, manifest depot, dan build portabel — semua dalam satu.",
   "download": "Unduh",
-  "installer": "Unduh — Penginstal",
   "verified": "Terverifikasi",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "Gabung Discord SteamTools",
   "discordText": "Discord",
   "navFeatures": "Fitur",
-  "featuresTitle": "Semua yang Anda butuhkan. Tanpa yang tidak perlu.",
   "platformsTitle": "Unduh untuk sistem Anda.",
   "recommended": "Direkomendasikan untuk Anda",
   "versionLabel": "Versi",
@@ -80,5 +78,81 @@
       "q": "Bagaimana cara mendapatkan bantuan atau melaporkan bug?",
       "a": "Bergabunglah dengan Discord SteamTools untuk mendapatkan bantuan, melaporkan bug, dan mengikuti pembaruan."
     }
-  ]
+  ],
+  "heroTitle": "Tambahkan game apa pun ke Steam.",
+  "heroTitleMuted": "Perbaiki, perbarui, dan jaga tetap jalan.",
+  "downloadFor": "Unduh untuk {os}",
+  "otherPlatforms": "Platform lain",
+  "heroToastTitle": "Ditambahkan ke pustaka Anda",
+  "heroToastText": "Mulai ulang Steam untuk memulai unduhan",
+  "tourTitle": "Satu jendela untuk seluruh pustaka Anda.",
+  "tourTitleMuted": "Setiap alat, tepat di tempat Anda mencarinya.",
+  "tour": [
+    {
+      "title": "Jelajahi katalog",
+      "text": "Cari setiap game yang bisa ditambahkan SteamTools, lengkap dengan gambar, detail, dan satu tombol Instal."
+    },
+    {
+      "title": "Game terinstal Anda",
+      "text": "Lihat semua yang telah Anda tambahkan. Perbarui game saat manifest baru tersedia, atau hapus dengan sekali klik."
+    },
+    {
+      "title": "Perbaikan Game",
+      "text": "Perbaikan sekali klik untuk ribuan judul Steam, diperbarui secara rutin."
+    },
+    {
+      "title": "Pencapaian",
+      "text": "Buka game apa pun di akun Anda dan kelola pencapaiannya."
+    },
+    {
+      "title": "Perbaikan Steam",
+      "text": "Membersihkan cache, mengatur ulang folder yang rusak, dan memulai ulang Steam, dengan setiap langkah ditampilkan saat berjalan."
+    }
+  ],
+  "installTitle": "Tempel tautan.",
+  "installTitleMuted": "SteamTools mengurus sisanya.",
+  "installSteps": [
+    {
+      "title": "Tempel AppID atau tautan toko",
+      "text": "Tautan toko, tautan steam://, dan AppID biasa semuanya bisa."
+    },
+    {
+      "title": "Manifest diambil",
+      "text": "SteamTools mengambil skrip Lua dan manifest depot dari para penyedianya."
+    },
+    {
+      "title": "Mulai ulang Steam",
+      "text": "Game sudah ada di pustaka Anda, siap diunduh seperti game lainnya."
+    }
+  ],
+  "demoTitle": "Instal game",
+  "demoField": "AppID atau tautan toko Steam",
+  "demoButton": "Instal",
+  "demoSteps": [
+    "Mencari game",
+    "Mengambil manifest",
+    "Menginstal file",
+    "Memulai ulang Steam"
+  ],
+  "demoDone": "Ditambahkan ke pustaka Anda",
+  "alsoTitle": "Ringan, cepat, dan milik Anda.",
+  "alsoTitleMuted": "Detail yang membuatnya terasa pas.",
+  "also": [
+    {
+      "title": "Diagnostik",
+      "text": "Memeriksa file, folder, pengguna, proses, dan disk Steam, lalu memberi tahu apa yang salah."
+    },
+    {
+      "title": "Tampilan Anda",
+      "text": "Jendela tembus pandang, beberapa warna aksen, mode ringkas, dan animasi yang bisa dimatikan."
+    }
+  ],
+  "downloadTitleMuted": "Gratis. Portabel. Di bawah {limit} MB.",
+  "hostedOnGithub": "Build dihosting di GitHub",
+  "faqHelp": "Masih buntu? Tanyakan di Discord.",
+  "ctaTitle": "Siap kapan pun Steam siap.",
+  "ctaText": "Gratis untuk Windows dan Linux.",
+  "footProduct": "Produk",
+  "footCommunity": "Komunitas",
+  "footLanguage": "Bahasa"
 }

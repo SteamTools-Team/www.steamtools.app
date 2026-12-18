@@ -3,7 +3,6 @@
   "description": "SteamTools 무료 다운로드: 게임 수정, Lua/Manifest 프로바이더, 디포 매니페스트 업데이트, 휴대용 빌드가 포함된 무료 Steam 툴킷. 150,000개 이상의 게임 지원.",
   "tagline": "무료 Steam 툴킷: 게임 수정, Lua/Manifest 프로바이더, 디포 매니페스트, 휴대용 빌드 — 올인원.",
   "download": "다운로드",
-  "installer": "다운로드 — 설치 프로그램",
   "verified": "확인됨",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "SteamTools Discord 가입",
   "discordText": "Discord",
   "navFeatures": "기능",
-  "featuresTitle": "필요한 모든 것. 불필요한 것은 없이.",
   "platformsTitle": "사용 중인 시스템에 맞게 다운로드하세요.",
   "recommended": "추천",
   "versionLabel": "버전",
@@ -80,5 +78,81 @@
       "q": "도움을 받거나 버그를 신고하려면 어떻게 하나요?",
       "a": "SteamTools Discord에 참여해 도움을 받고, 버그를 신고하고, 업데이트 소식을 확인하세요."
     }
-  ]
+  ],
+  "heroTitle": "어떤 게임이든 Steam에 추가하세요.",
+  "heroTitleMuted": "수정, 업데이트, 안정적인 실행까지.",
+  "downloadFor": "{os}용 다운로드",
+  "otherPlatforms": "다른 플랫폼",
+  "heroToastTitle": "라이브러리에 추가됨",
+  "heroToastText": "다운로드를 시작하려면 Steam을 재시작하세요",
+  "tourTitle": "라이브러리 전체를 한 창에서.",
+  "tourTitleMuted": "모든 도구가 찾는 바로 그곳에.",
+  "tour": [
+    {
+      "title": "카탈로그 둘러보기",
+      "text": "SteamTools로 추가할 수 있는 모든 게임을 아트워크, 상세 정보와 함께 검색하고 설치 버튼 하나로 설치하세요."
+    },
+    {
+      "title": "설치된 게임",
+      "text": "추가한 모든 게임을 확인하세요. 새 매니페스트가 나오면 게임을 업데이트하고, 클릭 한 번으로 삭제할 수 있습니다."
+    },
+    {
+      "title": "게임 수정",
+      "text": "수천 개의 Steam 타이틀을 위한 원클릭 수정, 정기 업데이트."
+    },
+    {
+      "title": "도전 과제",
+      "text": "계정의 게임을 열고 도전 과제를 관리하세요."
+    },
+    {
+      "title": "Steam 복구",
+      "text": "캐시를 지우고 손상된 폴더를 초기화한 뒤 Steam을 재시작하며, 모든 단계를 실시간으로 보여줍니다."
+    }
+  ],
+  "installTitle": "링크를 붙여넣으세요.",
+  "installTitleMuted": "나머지는 SteamTools가 처리합니다.",
+  "installSteps": [
+    {
+      "title": "AppID 또는 상점 링크 붙여넣기",
+      "text": "상점 링크, steam:// 링크, AppID 모두 사용할 수 있습니다."
+    },
+    {
+      "title": "매니페스트 가져오기",
+      "text": "SteamTools가 제공자에게서 Lua 스크립트와 디포 매니페스트를 가져옵니다."
+    },
+    {
+      "title": "Steam 재시작",
+      "text": "게임이 라이브러리에 추가되어 다른 게임처럼 다운로드할 수 있습니다."
+    }
+  ],
+  "demoTitle": "게임 설치",
+  "demoField": "AppID 또는 Steam 상점 링크",
+  "demoButton": "설치",
+  "demoSteps": [
+    "게임 찾는 중",
+    "매니페스트 가져오는 중",
+    "파일 설치 중",
+    "Steam 재시작 중"
+  ],
+  "demoDone": "라이브러리에 추가됨",
+  "alsoTitle": "작고, 빠르고, 내 마음대로.",
+  "alsoTitleMuted": "사용감을 완성하는 디테일.",
+  "also": [
+    {
+      "title": "진단",
+      "text": "Steam의 파일, 폴더, 사용자, 프로세스, 디스크를 점검하고 무엇이 문제인지 알려줍니다."
+    },
+    {
+      "title": "나만의 스타일",
+      "text": "반투명 창, 여러 강조 색상, 컴팩트 모드, 끌 수 있는 애니메이션."
+    }
+  ],
+  "downloadTitleMuted": "무료. 휴대용. {limit}MB 미만.",
+  "hostedOnGithub": "빌드는 GitHub에서 호스팅됩니다",
+  "faqHelp": "아직 해결되지 않았나요? Discord에서 물어보세요.",
+  "ctaTitle": "Steam만 있으면 바로 시작.",
+  "ctaText": "Windows와 Linux에서 무료로 사용하세요.",
+  "footProduct": "제품",
+  "footCommunity": "커뮤니티",
+  "footLanguage": "언어"
 }

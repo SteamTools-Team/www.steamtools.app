@@ -3,7 +3,6 @@
   "description": "Tải SteamTools miễn phí — bộ công cụ Steam với sửa lỗi game, nhà cung cấp Lua/Manifest, cập nhật manifest kho và bản di động. Hỗ trợ hơn 150.000 game.",
   "tagline": "Bộ công cụ Steam miễn phí: sửa lỗi game, nhà cung cấp Lua/Manifest, manifest kho và bản di động — tất cả trong một.",
   "download": "Tải xuống",
-  "installer": "Tải xuống — Trình cài đặt",
   "verified": "Đã xác minh",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "Tham gia Discord SteamTools",
   "discordText": "Discord",
   "navFeatures": "Tính năng",
-  "featuresTitle": "Mọi thứ bạn cần. Không gì thừa.",
   "platformsTitle": "Tải xuống cho hệ thống của bạn.",
   "recommended": "Đề xuất cho bạn",
   "versionLabel": "Phiên bản",
@@ -80,5 +78,81 @@
       "q": "Làm sao để được hỗ trợ hoặc báo lỗi?",
       "a": "Tham gia Discord SteamTools để được hỗ trợ, báo lỗi và theo dõi cập nhật."
     }
-  ]
+  ],
+  "heroTitle": "Thêm mọi game vào Steam.",
+  "heroTitleMuted": "Sửa lỗi, cập nhật, giữ game chạy ổn định.",
+  "downloadFor": "Tải xuống cho {os}",
+  "otherPlatforms": "Nền tảng khác",
+  "heroToastTitle": "Đã thêm vào thư viện",
+  "heroToastText": "Khởi động lại Steam để bắt đầu tải xuống",
+  "tourTitle": "Một cửa sổ cho cả thư viện của bạn.",
+  "tourTitleMuted": "Mọi công cụ, ngay nơi bạn tìm.",
+  "tour": [
+    {
+      "title": "Duyệt danh mục",
+      "text": "Tìm mọi game SteamTools có thể thêm, kèm ảnh, thông tin chi tiết và một nút Cài đặt duy nhất."
+    },
+    {
+      "title": "Game đã cài",
+      "text": "Xem mọi thứ bạn đã thêm. Cập nhật game khi có manifest mới, hoặc gỡ bỏ chỉ với một cú nhấp."
+    },
+    {
+      "title": "Sửa lỗi trò chơi",
+      "text": "Sửa lỗi một chạm cho hàng nghìn tựa game Steam, cập nhật thường xuyên."
+    },
+    {
+      "title": "Thành tựu",
+      "text": "Mở bất kỳ game nào trong tài khoản và quản lý thành tựu của game đó."
+    },
+    {
+      "title": "Sửa chữa Steam",
+      "text": "Xóa bộ nhớ đệm, đặt lại các thư mục bị hỏng và khởi động lại Steam, hiển thị từng bước khi đang chạy."
+    }
+  ],
+  "installTitle": "Dán một liên kết.",
+  "installTitleMuted": "SteamTools lo phần còn lại.",
+  "installSteps": [
+    {
+      "title": "Dán AppID hoặc liên kết cửa hàng",
+      "text": "Liên kết cửa hàng, liên kết steam:// và AppID đơn thuần đều dùng được."
+    },
+    {
+      "title": "Tải manifest",
+      "text": "SteamTools lấy script Lua và manifest depot từ các nhà cung cấp."
+    },
+    {
+      "title": "Khởi động lại Steam",
+      "text": "Game đã có trong thư viện, sẵn sàng tải xuống như mọi game khác."
+    }
+  ],
+  "demoTitle": "Cài đặt game",
+  "demoField": "AppID hoặc liên kết cửa hàng Steam",
+  "demoButton": "Cài đặt",
+  "demoSteps": [
+    "Đang tìm game",
+    "Đang tải manifest",
+    "Đang cài đặt tệp",
+    "Đang khởi động lại Steam"
+  ],
+  "demoDone": "Đã thêm vào thư viện",
+  "alsoTitle": "Nhỏ gọn, nhanh và của riêng bạn.",
+  "alsoTitleMuted": "Những chi tiết tạo nên sự khác biệt.",
+  "also": [
+    {
+      "title": "Chẩn đoán",
+      "text": "Kiểm tra tệp, thư mục, người dùng, tiến trình và ổ đĩa của Steam, rồi cho bạn biết lỗi ở đâu."
+    },
+    {
+      "title": "Giao diện của bạn",
+      "text": "Cửa sổ trong mờ, nhiều màu nhấn, chế độ thu gọn và hiệu ứng chuyển động có thể tắt."
+    }
+  ],
+  "downloadTitleMuted": "Miễn phí. Di động. Dưới {limit} MB.",
+  "hostedOnGithub": "Bản dựng được lưu trên GitHub",
+  "faqHelp": "Vẫn gặp khó? Hỏi trên Discord.",
+  "ctaTitle": "Sẵn sàng khi Steam sẵn sàng.",
+  "ctaText": "Miễn phí cho Windows và Linux.",
+  "footProduct": "Sản phẩm",
+  "footCommunity": "Cộng đồng",
+  "footLanguage": "Ngôn ngữ"
 }

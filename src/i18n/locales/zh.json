@@ -3,7 +3,6 @@
   "description": "下载 SteamTools，免费 Steam 工具包，提供游戏修复、Lua/Manifest 提供器、存储库清单更新和便携版。支持 150,000+ 款游戏。",
   "tagline": "免费 Steam 工具包：游戏修复、Lua/Manifest 提供器、存储库清单和便携版 —— 集于一体。",
   "download": "下载",
-  "installer": "下载 — 安装程序",
   "verified": "已验证",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "加入 SteamTools Discord",
   "discordText": "Discord",
   "navFeatures": "功能",
-  "featuresTitle": "你需要的一切，仅此而已。",
   "platformsTitle": "下载适合你系统的版本。",
   "recommended": "为你推荐",
   "versionLabel": "版本",
@@ -80,5 +78,81 @@
       "q": "如何获取帮助或反馈问题？",
       "a": "加入 SteamTools Discord，获取帮助、反馈问题并关注更新。"
     }
-  ]
+  ],
+  "heroTitle": "将任意游戏添加到 Steam。",
+  "heroTitleMuted": "修复、更新，持续稳定运行。",
+  "downloadFor": "下载 {os} 版",
+  "otherPlatforms": "其他平台",
+  "heroToastTitle": "已添加到你的库",
+  "heroToastText": "重启 Steam 即可开始下载",
+  "tourTitle": "一个窗口，管理整个游戏库。",
+  "tourTitleMuted": "每个工具，都在你想找的地方。",
+  "tour": [
+    {
+      "title": "浏览目录",
+      "text": "搜索 SteamTools 可添加的所有游戏，附带封面、详情和一个安装按钮。"
+    },
+    {
+      "title": "已安装的游戏",
+      "text": "查看你添加的所有游戏。有新清单时更新游戏，或一键移除。"
+    },
+    {
+      "title": "游戏修复",
+      "text": "一键修复数千款 Steam 游戏，定期更新。"
+    },
+    {
+      "title": "成就",
+      "text": "打开你账户中的任意游戏，管理它的成就。"
+    },
+    {
+      "title": "Steam 修复",
+      "text": "清理缓存、重置损坏的文件夹并重启 Steam，每一步都会实时显示。"
+    }
+  ],
+  "installTitle": "粘贴一个链接。",
+  "installTitleMuted": "剩下的交给 SteamTools。",
+  "installSteps": [
+    {
+      "title": "粘贴 AppID 或商店链接",
+      "text": "商店链接、steam:// 链接和纯 AppID 均可使用。"
+    },
+    {
+      "title": "获取清单",
+      "text": "SteamTools 从各个提供源获取 Lua 脚本和仓库清单。"
+    },
+    {
+      "title": "重启 Steam",
+      "text": "游戏已在你的库中，可以像其他游戏一样下载。"
+    }
+  ],
+  "demoTitle": "安装游戏",
+  "demoField": "AppID 或 Steam 商店链接",
+  "demoButton": "安装",
+  "demoSteps": [
+    "正在查找游戏",
+    "正在获取清单",
+    "正在安装文件",
+    "正在重启 Steam"
+  ],
+  "demoDone": "已添加到你的库",
+  "alsoTitle": "小巧、快速，由你掌控。",
+  "alsoTitleMuted": "细节之处，恰到好处。",
+  "also": [
+    {
+      "title": "诊断",
+      "text": "检查 Steam 的文件、文件夹、用户、进程和磁盘，并告诉你问题所在。"
+    },
+    {
+      "title": "个性外观",
+      "text": "半透明窗口、多种强调色、紧凑模式，动画也可以关闭。"
+    }
+  ],
+  "downloadTitleMuted": "免费。便携。不到 {limit} MB。",
+  "hostedOnGithub": "构建托管于 GitHub",
+  "faqHelp": "还有问题？到 Discord 提问。",
+  "ctaTitle": "Steam 一启动，随时可用。",
+  "ctaText": "免费，支持 Windows 和 Linux。",
+  "footProduct": "产品",
+  "footCommunity": "社区",
+  "footLanguage": "语言"
 }

@@ -39,8 +39,9 @@ export const defaultLocale = locales[0];
 
 const files = import.meta.glob<Translation>('./locales/*.json', { eager: true, import: 'default' });
 
+/** A locale file may lag behind en.json: any key it lacks falls back to English. */
 export function getTranslation(code: string): Translation {
   const t = files[`./locales/${code}.json`];
   if (!t) throw new Error(`Missing translation file: src/i18n/locales/${code}.json`);
-  return t;
+  return code === 'en' ? t : { ...en, ...t };
 }

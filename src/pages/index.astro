@@ -18,7 +18,7 @@ const map: Record<string, string> = Object.fromEntries(locales.map((l) => [l.cod
         try { localStorage.setItem('l', l); } catch (e) {}
       }
       // English is served right here: keep "/" as the indexed page.
-      if (l !== fallback) location.replace('/' + l + '/');
+      if (l !== fallback) location.replace('/' + l + '/' + location.hash);
     })();
   </script>
   <Home locale={defaultLocale} />

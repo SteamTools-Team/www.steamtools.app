@@ -1,6 +1,14 @@
 ---
 import { Image } from 'astro:assets';
 import appIcon from '../assets/app-icon.png';
+import shotDashboard from '../assets/shots/dashboard.webp';
+import shotAvailable from '../assets/shots/available.webp';
+import shotInstalled from '../assets/shots/installed.webp';
+import shotFixes from '../assets/shots/gamefixes.webp';
+import shotAchievements from '../assets/shots/achievements.webp';
+import shotRepair from '../assets/shots/repair.webp';
+import capsule from '../assets/shots/capsule.webp';
+import AppWindow from './AppWindow.astro';
 import Icon from './Icon.astro';
 import { getTranslation, type Locale } from '../i18n';
 import { getRelease, links, manifestProviders, platforms, releaseDateApi, type Os } from '../site';
@@ -19,8 +27,6 @@ const formatDate = (iso: string) =>
   new Intl.DateTimeFormat(locale.intl, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const fill = (s: string) =>
   s.replace('{size}', String(Math.round(sizesMb.windows))).replace('{limit}', String(Math.ceil(sizesMb.windows / 5) * 5));
-/** Split a heading into words for the word-by-word reveal (CJK headings stay one block). */
-const words = (s: string) => s.split(/\s+/);
 
 const faqJsonLd = {
   '@context': 'https://schema.org',
@@ -33,140 +39,317 @@ const faqJsonLd = {
   })),
 };
 
-const featureIcons = ['gamepad', 'box', 'shield'] as const;
 const osList: Os[] = ['windows', 'linux'];
 const osIcon = { windows: 'windows', linux: 'terminal' } as const;
-const brand = [...'SteamTools'];
----
-<section class="wrap hero">
-  <a class="eyebrow" href="#download">
-    <span class="dot" aria-hidden="true"></span>
-    {osList.map((os) => (
-      <span data-os-only={os}>
-        <strong data-version={os}>v{versions[os]}</strong> · {platforms[os].name}
-      </span>
-    ))}
-  </a>
+const downloadFor = (os: Os) => t.downloadFor.replace('{os}', platforms[os].name);
 
-  <div class="hero-lockup">
-    <div class="app-icon" data-tilt>
-      <div class="app-icon-inner">
-        <Image src={appIcon} alt="SteamTools" width={144} height={144} densities={[1, 2]} loading="eager" fetchpriority="high" />
+/** Tour: one screenshot per entry of t.tour, same order. */
+const tourShots = [shotAvailable, shotInstalled, shotFixes, shotAchievements, shotRepair];
+
+/** "Also in the box": two existing feature texts + two new ones. Each shows a small piece
+ *  of the real product (file, verified badge, the process the diagnostic watches, the
+ *  accent colors of Settings) instead of a generic icon. */
+const also = [
+  { proof: 'file', ...t.features[1] },
+  { proof: 'verified', ...t.features[2] },
+  { proof: 'process', ...t.also[0] },
+  { proof: 'accents', ...t.also[1] },
+] as const;
+/** The app's accent choices, in Settings order (software/go-version/web/css/tokens.css). */
+const appAccents = ['#6e5fd8', '#2f6fe0', '#13877a', '#f0b44c', '#d14a67', '#e4e4e7'];
+
+const demoApp = { name: 'ELDEN RING', appid: '1245620' };
+---
+<!-- ═══ Hero: what it is, the download, then the app itself ═══ -->
+<section class="hero">
+  <div class="wrap hero-head">
+    <div class="hero-copy">
+      <a class="hero-eyebrow" href="#download" data-hero-in style="--d:0">
+        <span class="live-dot" aria-hidden="true"></span>
+        {osList.map((os) => (
+          <span data-os-only={os}>
+            SteamTools <strong class="mono" data-version={os}>v{versions[os]}</strong> · {platforms[os].name}
+          </span>
+        ))}
+      </a>
+      <h1 class="hero-title" data-hero-in style="--d:1">
+        <span class="sr-only">SteamTools: </span>
+        <span class="hero-line">{t.heroTitle}</span>{' '}
+        <span class="hero-line muted">{t.heroTitleMuted}</span>
+      </h1>
+    </div>
+    <div class="hero-side" data-hero-in style="--d:2">
+      <p class="lead">{t.tagline}</p>
+      <div class="hero-cta">
+      <div class="hero-actions">
+        {osList.map((os) => (
+          <a class="btn btn-primary btn-lg" href={platforms[os].url} download={platforms[os].file} data-os-only={os}>
+            <Icon name="download" />
+            {downloadFor(os)}
+          </a>
+        ))}
+        <a class="btn btn-quiet btn-lg" href="#download">{t.otherPlatforms}</a>
+      </div>
+      <p class="hero-meta">
+        <span class="verified"><Icon name="verified" />{t.verified}</span>
+        {osList.map((os) => <span class="mono" data-os-only={os}>{platforms[os].file}</span>)}
+        {osList.map((os) => <span data-os-only={os}>{size(os)}</span>)}
+        {date && <time class="release-date" datetime={date} data-intl={locale.intl}>{formatDate(date)}</time>}
+      </p>
       </div>
     </div>
-    <h1 aria-label={`SteamTools — ${t.heading}`}>
-      {brand.map((c, i) => <span class="char" style={`--i:${i}`} aria-hidden="true">{c}</span>)}
-    </h1>
-  </div>
-  <p class="lead">{t.tagline}</p>
-
-  <div class="hero-actions">
-    {osList.map((os) => (
-      <a class="btn btn-primary" href={platforms[os].url} download={platforms[os].file} data-os-only={os}>
-        <Icon name="download" />
-        {t.download}
-      </a>
-    ))}
-    <a class="link-arrow" href="#download">
-      {t.platformsTitle.replace(/[.。]$/, '')}
-      <Icon name="arrow" />
-    </a>
   </div>
 
-  <div class="hero-meta">
-    <span class="verified"><Icon name="verified" />{t.verified}</span>
-    {osList.map((os) => <span data-os-only={os}>{platforms[os].file}</span>)}
-    {osList.map((os) => <span data-os-only={os}>{size(os)}</span>)}
-    {date && <time class="release-date" datetime={date} data-intl={locale.intl}>{formatDate(date)}</time>}
+  <div class="wrap hero-stage" data-hero-in style="--d:3">
+    <div class="hero-window" data-flatten>
+      <AppWindow src={shotDashboard} alt={`SteamTools — ${t.heading}`} priority>
+        <div class="app-toast" aria-hidden="true">
+          <span class="app-toast-icon"><Icon name="check" /></span>
+          <span class="app-toast-text">
+            <strong>{t.heroToastTitle}</strong>
+            <span>{demoApp.name} · {t.heroToastText}</span>
+          </span>
+        </div>
+      </AppWindow>
+    </div>
   </div>
 </section>
 
+<!-- ═══ Figures ═══ -->
 <div class="wrap">
-  <div class="stats" data-reveal>
+  <dl class="figures" data-reveal>
     {t.stats.map((s, i) => (
-      <div class="stat" style={`--d:${i}`}>
-        <strong data-count>{fill(s.value)}</strong>
-        <span>{s.label.trim()}</span>
+      <div class="figure" style={`--d:${i}`}>
+        <dt>{s.label.trim()}</dt>
+        <dd data-count>{fill(s.value)}</dd>
       </div>
     ))}
-  </div>
+  </dl>
 </div>
 
-<section class="wrap section" id="features">
-  <header class="section-head" data-reveal>
-    <span class="kicker">{t.navFeatures}</span>
-    <h2>{words(t.featuresTitle).map((w, i, all) => <><span class="word" style={`--w:${i}`}>{w}</span>{i < all.length - 1 && ' '}</>)}</h2>
-  </header>
-  <div class="bento">
-    {t.features.map((f, i) => (
-      <article class:list={['tile', 'spot', { 'tile-wide': i === 0 }]} data-reveal style={`--d:${i}`}>
-        <span class="spot-glow" aria-hidden="true"></span>
-        <div class="tile-icon"><Icon name={featureIcons[i]} /></div>
-        <h3>{f.title}</h3>
-        <p>{fill(f.text)}</p>
-      </article>
-    ))}
-  </div>
-  <article class="tile spot manifest" data-reveal>
-    <span class="spot-glow" aria-hidden="true"></span>
-    <div class="tile-icon"><Icon name="layers" /></div>
-    <div class="manifest-body">
-      <h3>{t.manifestTitle}</h3>
-      <p>{t.manifestText}</p>
-      <ul class="providers" aria-label={t.manifestProviders}>
-        {manifestProviders.map((p) => <li>{p}</li>)}
-        <li class="providers-more">{t.manifestMore}</li>
-      </ul>
+<!-- ═══ Tour: the app, one tool at a time ═══ -->
+<section class="section tour" id="features">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2>{t.tourTitle} <span class="muted">{t.tourTitleMuted}</span></h2>
+    </header>
+    <div class="tour-grid" data-tour>
+      <div class="tour-list" role="tablist" aria-label={t.navFeatures} data-reveal>
+        {t.tour.map((item, i) => (
+          <button
+            class:list={['tour-tab', { 'is-active': i === 0 }]}
+            type="button"
+            role="tab"
+            id={`tour-tab-${i}`}
+            aria-controls={`tour-panel-${i}`}
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+          >
+            <span class="tour-tab-title">{item.title}</span>
+            <span class="tour-tab-text" aria-hidden="true"><span>{item.text}</span></span>
+            <span class="tour-progress" aria-hidden="true"></span>
+          </button>
+        ))}
+      </div>
+      <p class="tour-caption">{t.tour[0].text}</p>
+      <div class="tour-stage" data-reveal>
+        <div class="tour-shots">
+        {tourShots.map((shot, i) => (
+          <div
+            class:list={['tour-panel', { 'is-active': i === 0 }]}
+            role="tabpanel"
+            id={`tour-panel-${i}`}
+            aria-labelledby={`tour-tab-${i}`}
+            aria-hidden={i === 0 ? undefined : 'true'}
+            tabindex={i === 0 ? 0 : -1}
+          >
+            <AppWindow src={shot} alt={t.tour[i].title} sizes="(min-width: 1240px) 780px, (min-width: 1081px) 62vw, (min-width: 761px) 100vw, 170vw" />
+          </div>
+        ))}
+        </div>
+      </div>
     </div>
-    <a class="btn btn-primary" href={links.manifest} target="_blank" rel="noopener">
-      {t.manifestCta}
-      <Icon name="external" />
-    </a>
-  </article>
+  </div>
 </section>
 
-<section class="wrap section" id="download">
-  <header class="section-head" data-reveal>
-    <span class="kicker">{t.download}</span>
-    <h2>{words(t.platformsTitle).map((w, i, all) => <><span class="word" style={`--w:${i}`}>{w}</span>{i < all.length - 1 && ' '}</>)}</h2>
-  </header>
-  <div class="platforms">
-    {osList.map((os, i) => (
-      <article class="platform spot" data-platform={os} data-reveal style={`--d:${i}`}>
-        <span class="spot-glow" aria-hidden="true"></span>
-        <span class="badge">{t.recommended}</span>
-        <div class="platform-logo"><Icon name={osIcon[os]} /></div>
-        <h3>{platforms[os].name}</h3>
-        <p class="platform-meta">
-          <span data-version={os}>v{versions[os]}</span>
-          <span>{platforms[os].file}</span>
-          <span>{size(os)}</span>
-        </p>
-        <a class="btn btn-primary" href={platforms[os].url} download={platforms[os].file}>
-          <Icon name="download" />
-          {t.download}
+<!-- ═══ How an install works: steps + a live replay of the app ═══ -->
+<section class="section install" id="how">
+  <div class="wrap install-grid">
+    <div class="install-copy">
+      <h2 data-reveal>{t.installTitle} <span class="muted">{t.installTitleMuted}</span></h2>
+      <ol class="steps">
+        {t.installSteps.map((step, i) => (
+          <li class="step" data-reveal style={`--d:${i}`}>
+            <span class="step-num mono" aria-hidden="true">{i + 1}</span>
+            <div>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <div class="providers" data-reveal>
+        <p class="providers-title">{t.manifestTitle}</p>
+        <p class="providers-text">{t.manifestText}</p>
+        <ul class="provider-list" aria-label={t.manifestProviders}>
+          {manifestProviders.map((p) => <li>{p}</li>)}
+          <li class="provider-more">{t.manifestMore}</li>
+        </ul>
+        <a class="link-arrow" href={links.manifest} target="_blank" rel="noopener">
+          {t.manifestCta}
+          <Icon name="external" />
         </a>
-      </article>
-    ))}
+      </div>
+    </div>
+
+    <div class="demo-wrap" data-reveal>
+      <div class="demo" data-demo aria-hidden="true">
+        <div class="demo-bar">
+          <span class="demo-bar-title">{t.demoTitle}</span>
+          <span class="demo-bar-controls"><i></i><i></i></span>
+        </div>
+        <div class="demo-body">
+          <span class="demo-label">{t.demoField}</span>
+          <div class="demo-row">
+            <span class="demo-input mono" dir="ltr">
+              <span data-demo-type data-text={`store.steampowered.com/app/${demoApp.appid}`}></span><span class="demo-caret"></span>
+            </span>
+            <span class="demo-btn"><Icon name="download" />{t.demoButton}</span>
+          </div>
+          <ol class="demo-steps">
+            {t.demoSteps.map((s) => (
+              <li class="demo-step">
+                <span class="demo-state"><Icon name="check" /></span>
+                <span>{s}</span>
+              </li>
+            ))}
+          </ol>
+          <div class="demo-result">
+            <Image class="demo-cover" src={capsule} alt="" width={182} height={85} densities={[1, 2]} />
+            <span class="demo-game">
+              <strong>{demoApp.name}</strong>
+              <span class="mono">{demoApp.appid}</span>
+            </span>
+            <span class="demo-done"><Icon name="check" />{t.demoDone}</span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="wrap section section-last" id="faq">
-  <header class="section-head" data-reveal>
-    <span class="kicker">{t.navFaq}</span>
-    <h2>{words(t.faqTitle).map((w, i, all) => <><span class="word" style={`--w:${i}`}>{w}</span>{i < all.length - 1 && ' '}</>)}</h2>
-  </header>
-  <div class="faq" data-reveal>
-    {t.faq.map((item) => (
-      <details class="faq-item">
-        <summary>{item.q}</summary>
-        <p>{item.a}</p>
-      </details>
-    ))}
+<!-- ═══ Also in the box: a plain list, no cards ═══ -->
+<section class="section also">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2>{t.alsoTitle} <span class="muted">{t.alsoTitleMuted}</span></h2>
+    </header>
+    <ul class="also-list">
+      {also.map((item, i) => (
+        <li class="also-item" data-reveal style={`--d:${i}`}>
+          <p class="also-proof" aria-hidden="true">
+            {item.proof === 'file' && osList.map((os) => (
+              <span class="proof-chip" data-os-only={os}><span class="mono">{platforms[os].file}</span><span class="proof-dim">{size(os)}</span></span>
+            ))}
+            {item.proof === 'verified' && <span class="proof-chip verified"><Icon name="verified" />{t.verified}</span>}
+            {item.proof === 'process' && <span class="proof-chip"><span class="proof-dot"></span><span class="mono">steam.exe</span></span>}
+            {item.proof === 'accents' && (
+              <span class="proof-chip proof-accents">
+                {appAccents.map((c, n) => <span class="proof-swatch" style={`--c:${c}`} data-on={n === 0 ? '' : undefined}></span>)}
+              </span>
+            )}
+          </p>
+          <h3>{item.title}</h3>
+          <p>{fill(item.text)}</p>
+        </li>
+      ))}
+    </ul>
   </div>
 </section>
+
+<!-- ═══ Download: the visitor's system first ═══ -->
+<section class="section download" id="download">
+  <div class="wrap">
+    <header class="section-head" data-reveal>
+      <h2>{t.platformsTitle} <span class="muted">{fill(t.downloadTitleMuted)}</span></h2>
+    </header>
+    <div class="platforms">
+      {osList.map((os, i) => (
+        <article class="platform" data-platform={os} data-reveal style={`--d:${i}`}>
+          <div class="platform-top">
+            <span class="platform-logo"><Icon name={osIcon[os]} /></span>
+            <span class="platform-badge">{t.recommended}</span>
+          </div>
+          <h3>{platforms[os].name}</h3>
+          <p class="platform-meta">
+            <span>{t.versionLabel} <span class="mono" data-version={os}>v{versions[os]}</span></span>
+            <span class="mono">{platforms[os].file}</span>
+            <span>{size(os)}</span>
+          </p>
+          <a class="btn platform-btn" href={platforms[os].url} download={platforms[os].file}>
+            <Icon name="download" />
+            {downloadFor(os)}
+          </a>
+        </article>
+      ))}
+    </div>
+    <p class="download-note" data-reveal>
+      <span class="verified"><Icon name="verified" />{t.verified}</span>
+      <a href={links.github} target="_blank" rel="noopener noreferrer">{t.hostedOnGithub}<Icon name="external" /></a>
+    </p>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="section faq-section" id="faq">
+  <div class="wrap faq-grid">
+    <header class="faq-head" data-reveal>
+      <h2>{t.faqTitle}</h2>
+      <a class="link-arrow" href={links.discord} target="_blank" rel="noopener noreferrer">
+        {t.faqHelp}
+        <Icon name="arrow" />
+      </a>
+    </header>
+    <div class="faq" data-reveal>
+      {t.faq.map((item) => (
+        <details class="faq-item">
+          <summary>
+            <span>{item.q}</span>
+            <span class="faq-icon"><Icon name="plus" /></span>
+          </summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Closing call ═══ -->
+<section class="cta">
+  <div class="wrap cta-inner" data-reveal>
+    <div class="app-icon">
+      <div class="app-icon-inner">
+        <Image src={appIcon} alt="" width={72} height={72} densities={[1, 2]} />
+      </div>
+    </div>
+    <h2>{t.ctaTitle}</h2>
+    <p>{t.ctaText}</p>
+    <div class="cta-actions">
+      {osList.map((os) => (
+        <a class="btn btn-primary btn-lg" href={platforms[os].url} download={platforms[os].file} data-os-only={os}>
+          <Icon name="download" />
+          {downloadFor(os)}
+        </a>
+      ))}
+      <a class="btn btn-quiet btn-lg" href={links.discord} target="_blank" rel="noopener noreferrer">
+        <Icon name="discord" />
+        {t.discordText}
+      </a>
+    </div>
+  </div>
+</section>
+
 <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
-
 
 <script is:inline define:vars={{ api: releaseDateApi }}>
   // Refresh the release date (cached 1h to stay under GitHub's rate limit).

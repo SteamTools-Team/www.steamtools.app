@@ -4,6 +4,8 @@ import '@fontsource/comfortaa/700.css';
 import '../styles/global.css';
 import { Image } from 'astro:assets';
 import appIcon from '../assets/app-icon.png';
+import wall from '../assets/bg/wall.webp';
+import wallPortrait from '../assets/bg/wall-portrait.webp';
 import Icon from '../components/Icon.astro';
 import { defaultLocale, getTranslation, locales, type Locale } from '../i18n';
 import { configUrl, discordInvite, getRelease, links, platforms } from '../site';
@@ -91,7 +93,7 @@ const jsonLd = canonical && {
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     {noindex && <meta name="robots" content="noindex" />}
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#09090b" />
     <link rel="icon" href="/assets/fav.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/assets/logo.png" />
     <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
@@ -121,12 +123,10 @@ const jsonLd = canonical && {
     )}
     <slot name="head" />
   </head>
-  <body>
+  <body style={`--wall: url("${wall.src}"); --wall-portrait: url("${wallPortrait.src}");`}>
+    <!-- Fixed wallpaper under the whole page; the translucent app windows blur it (global.css) -->
+    <div class="bg-wall" aria-hidden="true"></div>
     <a class="skip" href="#main">Skip to content</a>
-
-    <div class="bg-layer bg-orbs" aria-hidden="true"><div class="o3"></div></div>
-    <div class="bg-layer bg-grid" aria-hidden="true"></div>
-    <div class="bg-layer bg-pattern" aria-hidden="true"></div>
 
     <header class="nav">
       <div class="wrap nav-inner">
@@ -135,15 +135,16 @@ const jsonLd = canonical && {
           <span>SteamTools</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          {home && <a href="#features">{t.navFeatures}</a>}
-          {home && <a href="#faq">{t.navFaq}</a>}
+          <a href={`${home ? '' : homeHref}#features`}>{t.navFeatures}</a>
+          <a href={`${home ? '' : homeHref}#download`}>{t.download}</a>
+          <a href={`${home ? '' : homeHref}#faq`}>{t.navFaq}</a>
           <a href={links.manifest} target="_blank" rel="noopener">Manifest</a>
           <a href={links.shop} target="_blank" rel="noopener">Premium</a>
         </nav>
         <div class="nav-actions">
           {locale && (
             <details class="lang-menu">
-              <summary aria-label="Language">
+              <summary aria-label={`${t.footLanguage} (${locale.code.toUpperCase()})`}>
                 <Icon name="globe" />
                 <span>{locale.code.toUpperCase()}</span>
               </summary>
@@ -158,6 +159,7 @@ const jsonLd = canonical && {
                       aria-current={l.path === locale.path ? 'page' : undefined}
                     >
                       {l.name}
+                      {l.path === locale.path && <Icon name="check" />}
                     </a>
                   </li>
                 ))}
@@ -172,8 +174,8 @@ const jsonLd = canonical && {
           </a>
           <a class="btn btn-primary btn-sm nav-download" href={home ? '#download' : `${homeHref}#download`}>
             {t.download}
-            <span data-os-only="windows" data-version="windows">v{versions.windows}</span>
-            <span data-os-only="linux" data-version="linux">v{versions.linux}</span>
+            <span class="mono" data-os-only="windows" data-version="windows">v{versions.windows}</span>
+            <span class="mono" data-os-only="linux" data-version="linux">v{versions.linux}</span>
           </a>
         </div>
       </div>
@@ -184,14 +186,30 @@ const jsonLd = canonical && {
     </main>
 
     <footer class="footer">
-      <div class="wrap footer-inner">
-        <span>{t.footerSince} · {t.footerBy}</span>
-        <nav aria-label="Footer">
+      <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-about">
+          <a class="footer-brand" href={homeHref}>
+            <Image src={appIcon} alt="" width={22} height={22} densities={[1, 2]} />
+            <span>SteamTools</span>
+          </a>
+          <p>{t.tagline}</p>
+        </div>
+        <nav class="footer-col" aria-label={t.footProduct}>
+          <h2>{t.footProduct}</h2>
+          <a href={`${home ? '' : homeHref}#features`}>{t.navFeatures}</a>
+          <a href={`${home ? '' : homeHref}#download`}>{t.download}</a>
+          <a href={`${home ? '' : homeHref}#faq`}>{t.navFaq}</a>
           <a href={links.manifest} target="_blank" rel="noopener">Manifest</a>
           <a href={links.shop} target="_blank" rel="noopener">Premium</a>
-          <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href={links.discord} target="_blank" rel="noopener noreferrer">{t.discordText}</a>
         </nav>
+        <nav class="footer-col" aria-label={t.footCommunity}>
+          <h2>{t.footCommunity}</h2>
+          <a href={links.discord} target="_blank" rel="noopener noreferrer">{t.discordText}</a>
+          <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+        <p class="footer-bottom">{t.footerSince} · {t.footerBy}</p>
+      </div>
       </div>
     </footer>
 

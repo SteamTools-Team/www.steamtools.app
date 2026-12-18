@@ -3,17 +3,16 @@
   "description": "Téléchargez SteamTools, le kit Steam gratuit pour les correctifs de jeux, le fournisseur Lua/Manifest, les mises à jour de dépôts et les builds portables. Plus de 150 000 jeux pris en charge.",
   "tagline": "Le kit Steam gratuit : correctifs de jeux, fournisseur Lua/Manifest, manifests de dépôts et builds portables — le tout en un.",
   "download": "Télécharger",
-  "installer": "Télécharger — Installable",
   "verified": "Vérifié",
   "sizeUnit": "Mo",
   "stats": [
     {
-      "value": "150,000+",
-      "label": " jeux supportés"
+      "value": "150 000+",
+      "label": " jeux pris en charge"
     },
     {
       "value": "Gratuit",
-      "label": " toujours & ouvert"
+      "label": " et ouvert à tous"
     },
     {
       "value": "~{size} Mo",
@@ -39,21 +38,20 @@
   "discordLabel": "Rejoindre le Discord SteamTools",
   "discordText": "Discord",
   "navFeatures": "Fonctionnalités",
-  "featuresTitle": "Tout ce qu'il faut. Rien de superflu.",
   "platformsTitle": "Téléchargez pour votre système.",
   "recommended": "Recommandé pour vous",
   "versionLabel": "Version",
   "manifestTitle": "Manifests Steam gratuits pour SteamTools",
-  "manifestText": "Récupérez les scripts Lua et les manifests de dépôts de n’importe quel jeu depuis plusieurs providers, au même endroit. Gratuit, rapide et toujours à jour.",
+  "manifestText": "Récupérez les scripts Lua et les manifests de dépôts de n’importe quel jeu depuis plusieurs fournisseurs, au même endroit. Gratuit, rapide et toujours à jour.",
   "manifestCta": "Ouvrir Manilua",
-  "manifestProviders": "Providers",
+  "manifestProviders": "Fournisseurs",
   "manifestMore": "et plus",
   "heading": "Kit Steam gratuit",
   "navFaq": "FAQ",
   "faqTitle": "Questions fréquentes",
   "faq": [
     {
-      "q": "Qu'est-ce que SteamTools ?",
+      "q": "Qu’est-ce que SteamTools ?",
       "a": "SteamTools est un kit Steam gratuit qui réunit dans une seule application légère des correctifs de jeux, un fournisseur Lua/Manifest, les mises à jour de manifests de dépôts et des builds portables."
     },
     {
@@ -62,23 +60,99 @@
     },
     {
       "q": "SteamTools est-il sûr ? Pourquoi mon antivirus le signale-t-il ?",
-      "a": "SteamTools est hébergé sur GitHub et vérifié à chaque version. Certains antivirus, Chrome ou Windows SmartScreen peuvent le signaler, car l'application n'est pas signée avec un certificat de signature de code EV. C'est un faux positif qui touche la plupart des nouvelles applications non signées."
+      "a": "SteamTools est hébergé sur GitHub et vérifié à chaque version. Certains antivirus, Chrome ou Windows SmartScreen peuvent le signaler, car l’application n’est pas signée avec un certificat de signature de code EV. C’est un faux positif qui touche la plupart des nouvelles applications non signées."
     },
     {
       "q": "Comment installer SteamTools ?",
-      "a": "Téléchargez SteamTools pour votre système et lancez-le : aucune installation n'est nécessaire."
+      "a": "Téléchargez SteamTools pour votre système et lancez-le : aucune installation n’est nécessaire."
     },
     {
       "q": "Que sont les scripts Lua et les manifests ?",
       "a": "Les scripts Lua et les manifests de dépôts sont les fichiers que SteamTools utilise pour ajouter et mettre à jour des jeux. Vous pouvez les obtenir gratuitement sur Manilua (manilua.steamtools.app), qui réunit plusieurs fournisseurs au même endroit."
     },
     {
-      "q": "Quels systèmes SteamTools prend-il en charge ?",
+      "q": "Quels systèmes SteamTools prend‑il en charge ?",
       "a": "SteamTools est disponible sur Windows et Linux."
     },
     {
-      "q": "Comment obtenir de l'aide ou signaler un bug ?",
-      "a": "Rejoignez le Discord SteamTools pour obtenir de l'aide, signaler des bugs et suivre les mises à jour."
+      "q": "Comment obtenir de l’aide ou signaler un bug ?",
+      "a": "Rejoignez le Discord SteamTools pour obtenir de l’aide, signaler des bugs et suivre les mises à jour."
     }
-  ]
+  ],
+  "heroTitle": "Ajoutez n’importe quel jeu à Steam.",
+  "heroTitleMuted": "Corrigez‑le, mettez‑le à jour, faites‑le tourner.",
+  "downloadFor": "Télécharger pour {os}",
+  "otherPlatforms": "Autres plateformes",
+  "heroToastTitle": "Ajouté à votre bibliothèque",
+  "heroToastText": "Redémarrez Steam pour lancer le téléchargement",
+  "tourTitle": "Une seule fenêtre pour toute votre bibliothèque.",
+  "tourTitleMuted": "Chaque outil, là où vous le cherchez.",
+  "tour": [
+    {
+      "title": "Parcourir le catalogue",
+      "text": "Recherchez tous les jeux que SteamTools peut ajouter, avec leurs visuels, leurs détails et un seul bouton Installer."
+    },
+    {
+      "title": "Vos jeux installés",
+      "text": "Retrouvez tout ce que vous avez ajouté. Mettez un jeu à jour quand de nouveaux manifests arrivent, ou supprimez-le en un clic."
+    },
+    {
+      "title": "Correctifs",
+      "text": "Correctifs en un clic pour des milliers de titres Steam, mis à jour régulièrement."
+    },
+    {
+      "title": "Succès",
+      "text": "Ouvrez n’importe quel jeu de votre compte et gérez ses succès."
+    },
+    {
+      "title": "Réparation de Steam",
+      "text": "Vide les caches, réinitialise les dossiers corrompus et redémarre Steam, en affichant chaque étape en direct."
+    }
+  ],
+  "installTitle": "Collez un lien.",
+  "installTitleMuted": "SteamTools s’occupe du reste.",
+  "installSteps": [
+    {
+      "title": "Collez un AppID ou un lien de la boutique",
+      "text": "Liens de la boutique, liens steam:// ou simple AppID : tout fonctionne."
+    },
+    {
+      "title": "Récupération des manifests",
+      "text": "SteamTools récupère le script Lua et les manifests de dépôts auprès de ses fournisseurs."
+    },
+    {
+      "title": "Redémarrez Steam",
+      "text": "Le jeu est dans votre bibliothèque, prêt à être téléchargé comme n’importe quel autre."
+    }
+  ],
+  "demoTitle": "Installer un jeu",
+  "demoField": "AppID ou lien de la boutique Steam",
+  "demoButton": "Installer",
+  "demoSteps": [
+    "Recherche du jeu",
+    "Récupération des manifests",
+    "Installation des fichiers",
+    "Redémarrage de Steam"
+  ],
+  "demoDone": "Ajouté à votre bibliothèque",
+  "alsoTitle": "Léger, rapide et à vous.",
+  "alsoTitleMuted": "Les détails qui font la différence.",
+  "also": [
+    {
+      "title": "Diagnostic",
+      "text": "Vérifie les fichiers, dossiers, utilisateurs, processus et disque de Steam, et vous indique ce qui ne va pas."
+    },
+    {
+      "title": "Votre style",
+      "text": "Une fenêtre translucide, plusieurs couleurs d’accent, un mode compact et des animations désactivables."
+    }
+  ],
+  "downloadTitleMuted": "Gratuit. Portable. Moins de {limit} Mo.",
+  "hostedOnGithub": "Les builds sont hébergés sur GitHub",
+  "faqHelp": "Toujours bloqué ? Demandez sur Discord.",
+  "ctaTitle": "Prêt dès que Steam l’est.",
+  "ctaText": "Gratuit pour Windows et Linux.",
+  "footProduct": "Produit",
+  "footCommunity": "Communauté",
+  "footLanguage": "Langue"
 }

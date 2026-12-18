@@ -3,7 +3,6 @@
   "description": "Pobierz SteamTools — darmowy zestaw narzędzi Steam: naprawy gier, dostawca Lua/Manifest, aktualizacje manifestów depot i wersje przenośne. Obsługuje ponad 150 000 gier.",
   "tagline": "Darmowy zestaw narzędzi Steam: naprawy gier, dostawca Lua/Manifest, manifesty depot i wersje przenośne — wszystko w jednym.",
   "download": "Pobierz",
-  "installer": "Pobierz — Instalator",
   "verified": "Zweryfikowano",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "Dołącz do Discord SteamTools",
   "discordText": "Discord",
   "navFeatures": "Funkcje",
-  "featuresTitle": "Wszystko, czego potrzebujesz. Nic ponadto.",
   "platformsTitle": "Pobierz dla swojego systemu.",
   "recommended": "Polecane dla Ciebie",
   "versionLabel": "Wersja",
@@ -80,5 +78,81 @@
       "q": "Jak uzyskać pomoc lub zgłosić błąd?",
       "a": "Dołącz do Discorda SteamTools, aby uzyskać pomoc, zgłaszać błędy i śledzić aktualizacje."
     }
-  ]
+  ],
+  "heroTitle": "Dodaj dowolną grę do Steam.",
+  "heroTitleMuted": "Napraw ją, zaktualizuj i utrzymaj w działaniu.",
+  "downloadFor": "Pobierz dla {os}",
+  "otherPlatforms": "Inne platformy",
+  "heroToastTitle": "Dodano do biblioteki",
+  "heroToastText": "Uruchom ponownie Steam, aby rozpocząć pobieranie",
+  "tourTitle": "Jedno okno na całą bibliotekę.",
+  "tourTitleMuted": "Każde narzędzie tam, gdzie go szukasz.",
+  "tour": [
+    {
+      "title": "Przeglądaj katalog",
+      "text": "Wyszukaj każdą grę, którą SteamTools może dodać — z grafiką, szczegółami i jednym przyciskiem Zainstaluj."
+    },
+    {
+      "title": "Zainstalowane gry",
+      "text": "Zobacz wszystko, co dodałeś. Zaktualizuj grę, gdy pojawią się nowe manifesty, albo usuń ją jednym kliknięciem."
+    },
+    {
+      "title": "Naprawy gier",
+      "text": "Naprawy jednym kliknięciem dla tysięcy tytułów Steam, regularnie aktualizowane."
+    },
+    {
+      "title": "Osiągnięcia",
+      "text": "Otwórz dowolną grę na swoim koncie i zarządzaj jej osiągnięciami."
+    },
+    {
+      "title": "Naprawa Steam",
+      "text": "Czyści pamięć podręczną, resetuje uszkodzone foldery i uruchamia ponownie Steam, pokazując na bieżąco każdy krok."
+    }
+  ],
+  "installTitle": "Wklej link.",
+  "installTitleMuted": "SteamTools zajmie się resztą.",
+  "installSteps": [
+    {
+      "title": "Wklej AppID lub link do sklepu",
+      "text": "Działają linki do sklepu, linki steam:// i same AppID."
+    },
+    {
+      "title": "Pobieranie manifestów",
+      "text": "SteamTools pobiera skrypt Lua i manifesty depotów od swoich dostawców."
+    },
+    {
+      "title": "Uruchom ponownie Steam",
+      "text": "Gra jest w Twojej bibliotece i można ją pobrać jak każdą inną."
+    }
+  ],
+  "demoTitle": "Zainstaluj grę",
+  "demoField": "AppID lub link do sklepu Steam",
+  "demoButton": "Zainstaluj",
+  "demoSteps": [
+    "Wyszukiwanie gry",
+    "Pobieranie manifestów",
+    "Instalowanie plików",
+    "Ponowne uruchamianie Steam"
+  ],
+  "demoDone": "Dodano do biblioteki",
+  "alsoTitle": "Lekki, szybki i Twój.",
+  "alsoTitleMuted": "Szczegóły, które robią różnicę.",
+  "also": [
+    {
+      "title": "Diagnostyka",
+      "text": "Sprawdza pliki, foldery, użytkowników, procesy i dysk Steam, a potem mówi, co jest nie tak."
+    },
+    {
+      "title": "Twój wygląd",
+      "text": "Półprzezroczyste okno, kilka kolorów akcentu, tryb kompaktowy i animacje, które możesz wyłączyć."
+    }
+  ],
+  "downloadTitleMuted": "Za darmo. Przenośny. Poniżej {limit} MB.",
+  "hostedOnGithub": "Kompilacje są hostowane na GitHubie",
+  "faqHelp": "Nadal masz problem? Zapytaj na Discordzie.",
+  "ctaTitle": "Gotowy, gdy Steam jest gotowy.",
+  "ctaText": "Za darmo na Windows i Linux.",
+  "footProduct": "Produkt",
+  "footCommunity": "Społeczność",
+  "footLanguage": "Język"
 }

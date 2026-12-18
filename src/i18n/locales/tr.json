@@ -3,7 +3,6 @@
   "description": "SteamTools'u ücretsiz indirin — oyun düzeltmeleri, Lua/Manifest sağlayıcısı, depot manifest güncellemeleri ve taşınabilir sürümler içeren ücretsiz Steam araç takımı. 150.000'den fazla oyunu destekler.",
   "tagline": "Ücretsiz Steam araç takımı: oyun düzeltmeleri, Lua/Manifest sağlayıcısı, depot manifestleri ve taşınabilir sürümler — hepsi bir arada.",
   "download": "İndir",
-  "installer": "İndir — Kurulumcu",
   "verified": "Doğrulandı",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "SteamTools Discord katılın",
   "discordText": "Discord",
   "navFeatures": "Özellikler",
-  "featuresTitle": "İhtiyacınız olan her şey. Fazlası değil.",
   "platformsTitle": "Sisteminiz için indirin.",
   "recommended": "Sizin için önerilen",
   "versionLabel": "Sürüm",
@@ -80,5 +78,81 @@
       "q": "Nasıl yardım alırım veya hata bildiririm?",
       "a": "Yardım almak, hata bildirmek ve güncellemeleri takip etmek için SteamTools Discord sunucusuna katılın."
     }
-  ]
+  ],
+  "heroTitle": "Her oyunu Steam'e ekleyin.",
+  "heroTitleMuted": "Düzeltin, güncelleyin, sorunsuz çalıştırın.",
+  "downloadFor": "{os} için indir",
+  "otherPlatforms": "Diğer platformlar",
+  "heroToastTitle": "Kütüphanenize eklendi",
+  "heroToastText": "İndirmeyi başlatmak için Steam'i yeniden başlatın",
+  "tourTitle": "Tüm kütüphaneniz tek pencerede.",
+  "tourTitleMuted": "Her araç, aradığınız yerde.",
+  "tour": [
+    {
+      "title": "Kataloğa göz atın",
+      "text": "SteamTools'un ekleyebildiği tüm oyunları görselleri, ayrıntıları ve tek bir Yükle düğmesiyle arayın."
+    },
+    {
+      "title": "Yüklü oyunlarınız",
+      "text": "Eklediğiniz her şeyi görün. Yeni manifestler geldiğinde oyunu güncelleyin ya da tek tıkla kaldırın."
+    },
+    {
+      "title": "Oyun Düzeltmeleri",
+      "text": "Binlerce Steam oyunu için tek tıkla düzeltme, düzenli olarak güncellenir."
+    },
+    {
+      "title": "Başarımlar",
+      "text": "Hesabınızdaki herhangi bir oyunu açın ve başarımlarını yönetin."
+    },
+    {
+      "title": "Steam onarımı",
+      "text": "Önbellekleri temizler, bozuk klasörleri sıfırlar ve Steam'i yeniden başlatır; her adım çalışırken gösterilir."
+    }
+  ],
+  "installTitle": "Bir bağlantı yapıştırın.",
+  "installTitleMuted": "Gerisini SteamTools halleder.",
+  "installSteps": [
+    {
+      "title": "AppID veya mağaza bağlantısı yapıştırın",
+      "text": "Mağaza bağlantıları, steam:// bağlantıları ve düz AppID'lerin hepsi çalışır."
+    },
+    {
+      "title": "Manifestler alınır",
+      "text": "SteamTools, Lua betiğini ve depo manifestlerini sağlayıcılarından çeker."
+    },
+    {
+      "title": "Steam'i yeniden başlatın",
+      "text": "Oyun artık kütüphanenizde, diğerleri gibi indirilmeye hazır."
+    }
+  ],
+  "demoTitle": "Oyun yükle",
+  "demoField": "AppID veya Steam mağaza bağlantısı",
+  "demoButton": "Yükle",
+  "demoSteps": [
+    "Oyun aranıyor",
+    "Manifestler alınıyor",
+    "Dosyalar yükleniyor",
+    "Steam yeniden başlatılıyor"
+  ],
+  "demoDone": "Kütüphanenize eklendi",
+  "alsoTitle": "Küçük, hızlı ve sizin.",
+  "alsoTitleMuted": "Farkı yaratan ayrıntılar.",
+  "also": [
+    {
+      "title": "Tanılama",
+      "text": "Steam'in dosyalarını, klasörlerini, kullanıcılarını, işlemlerini ve diskini kontrol eder, sorunun ne olduğunu söyler."
+    },
+    {
+      "title": "Size özel görünüm",
+      "text": "Yarı saydam pencere, birkaç vurgu rengi, kompakt mod ve kapatılabilen animasyonlar."
+    }
+  ],
+  "downloadTitleMuted": "Ücretsiz. Taşınabilir. {limit} MB altında.",
+  "hostedOnGithub": "Yapılar GitHub'da barındırılır",
+  "faqHelp": "Hâlâ takıldınız mı? Discord'da sorun.",
+  "ctaTitle": "Steam hazır olduğunda hazır.",
+  "ctaText": "Windows ve Linux için ücretsiz.",
+  "footProduct": "Ürün",
+  "footCommunity": "Topluluk",
+  "footLanguage": "Dil"
 }

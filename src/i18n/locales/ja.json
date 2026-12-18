@@ -3,21 +3,20 @@
   "description": "SteamTools を無料ダウンロード。ゲーム修正、Lua/Manifest プロバイダー、デポマニフェスト更新、ポータブル版を備えた無料の Steam ツールキット。150,000本以上のゲームに対応。",
   "tagline": "無料の Steam ツールキット: ゲーム修正、Lua/Manifest プロバイダー、デポマニフェスト、ポータブル版 — オールインワン。",
   "download": "ダウンロード",
-  "installer": "ダウンロード — インストーラー",
   "verified": "検証済み",
   "sizeUnit": "MB",
   "stats": [
     {
       "value": "150,000以上",
-      "label": "のゲームに対応"
+      "label": "対応ゲーム"
     },
     {
       "value": "常に無料",
-      "label": "・オープン"
+      "label": "誰でも使えるオープンなツール"
     },
     {
       "value": "~{size} MB",
-      "label": "の軽量設計"
+      "label": "軽量設計"
     }
   ],
   "features": [
@@ -39,7 +38,6 @@
   "discordLabel": "SteamTools Discordに参加",
   "discordText": "Discord",
   "navFeatures": "機能",
-  "featuresTitle": "必要なものすべて。余計なものはなし。",
   "platformsTitle": "お使いのシステム用にダウンロード。",
   "recommended": "おすすめ",
   "versionLabel": "バージョン",
@@ -80,5 +78,81 @@
       "q": "サポートを受けたり、バグを報告したりするには？",
       "a": "SteamTools の Discord に参加して、サポートを受けたり、バグを報告したり、最新情報をチェックしたりできます。"
     }
-  ]
+  ],
+  "heroTitle": "どんなゲームも Steam に追加。",
+  "heroTitleMuted": "修正も、更新も、安定動作も。",
+  "downloadFor": "{os} 版をダウンロード",
+  "otherPlatforms": "その他のプラットフォーム",
+  "heroToastTitle": "ライブラリに追加しました",
+  "heroToastText": "Steam を再起動するとダウンロードが始まります",
+  "tourTitle": "ライブラリ全体をひとつのウィンドウで。",
+  "tourTitleMuted": "すべてのツールが、探すその場所に。",
+  "tour": [
+    {
+      "title": "カタログを見る",
+      "text": "SteamTools で追加できるすべてのゲームを、アートワークや詳細とともに検索。インストールはボタンひとつです。"
+    },
+    {
+      "title": "インストール済みのゲーム",
+      "text": "追加したゲームを一覧で確認。新しいマニフェストが出たら更新、不要ならワンクリックで削除できます。"
+    },
+    {
+      "title": "ゲーム修正",
+      "text": "数千のSteamタイトルに対応するワンクリック修正、定期的に更新。"
+    },
+    {
+      "title": "実績",
+      "text": "アカウント内の任意のゲームを開いて、実績を管理できます。"
+    },
+    {
+      "title": "Steam の修復",
+      "text": "キャッシュの消去、壊れたフォルダーのリセット、Steam の再起動を行い、各ステップを実行中に表示します。"
+    }
+  ],
+  "installTitle": "リンクを貼るだけ。",
+  "installTitleMuted": "あとは SteamTools にお任せ。",
+  "installSteps": [
+    {
+      "title": "AppID かストアのリンクを貼り付け",
+      "text": "ストアのリンク、steam:// リンク、AppID のみ、どれでも使えます。"
+    },
+    {
+      "title": "マニフェストを取得",
+      "text": "SteamTools がプロバイダーから Lua スクリプトとデポマニフェストを取得します。"
+    },
+    {
+      "title": "Steam を再起動",
+      "text": "ゲームがライブラリに追加され、ほかのゲームと同じようにダウンロードできます。"
+    }
+  ],
+  "demoTitle": "ゲームをインストール",
+  "demoField": "AppID または Steam ストアのリンク",
+  "demoButton": "インストール",
+  "demoSteps": [
+    "ゲームを検索中",
+    "マニフェストを取得中",
+    "ファイルをインストール中",
+    "Steam を再起動中"
+  ],
+  "demoDone": "ライブラリに追加しました",
+  "alsoTitle": "軽く、速く、自分好みに。",
+  "alsoTitleMuted": "使い心地を支える細かな工夫。",
+  "also": [
+    {
+      "title": "診断",
+      "text": "Steam のファイル、フォルダー、ユーザー、プロセス、ディスクをチェックし、問題点を知らせます。"
+    },
+    {
+      "title": "外観のカスタマイズ",
+      "text": "半透明のウィンドウ、複数のアクセントカラー、コンパクトモード、オフにできるアニメーション。"
+    }
+  ],
+  "downloadTitleMuted": "無料。ポータブル。{limit}MB未満。",
+  "hostedOnGithub": "ビルドは GitHub でホストされています",
+  "faqHelp": "解決しない場合は Discord で質問してください。",
+  "ctaTitle": "Steam があれば、すぐに使えます。",
+  "ctaText": "Windows と Linux で無料で使えます。",
+  "footProduct": "製品",
+  "footCommunity": "コミュニティ",
+  "footLanguage": "言語"
 }

@@ -12,12 +12,6 @@ const icons = {
     width: 2.2,
     body: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
   },
-  box: {
-    body: '<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>',
-  },
-  shield: {
-    body: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
-  },
   verified: {
     width: 2.5,
     body: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/>',
@@ -48,6 +42,13 @@ const icons = {
   back: {
     width: 2.2,
     body: '<line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>',
+  },
+  check: {
+    width: 2.4,
+    body: '<polyline points="5 12.5 10 17.5 19 7.5"/>',
+  },
+  plus: {
+    body: '<line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>',
   },
 } satisfies Record<string, { body: string; fill?: boolean; width?: number }>;
 

@@ -3,7 +3,6 @@
   "description": "Download SteamTools, the free Steam toolkit for game fixes, Lua/Manifest provider, depot manifest updates and portable builds. Supports 150,000+ games.",
   "tagline": "The free Steam toolkit: game fixes, Lua/Manifest provider, depot manifests and portable builds — all in one.",
   "download": "Download",
-  "installer": "Download — Installer",
   "verified": "Verified",
   "sizeUnit": "MB",
   "stats": [
@@ -39,7 +38,6 @@
   "discordLabel": "Join SteamTools Discord",
   "discordText": "Discord",
   "navFeatures": "Features",
-  "featuresTitle": "Everything you need. Nothing you don't.",
   "platformsTitle": "Download for your system.",
   "recommended": "Recommended for you",
   "versionLabel": "Version",
@@ -80,5 +78,81 @@
       "q": "How do I get help or report a bug?",
       "a": "Join the SteamTools Discord to get help, report bugs and follow updates."
     }
-  ]
+  ],
+  "heroTitle": "Add any game to Steam.",
+  "heroTitleMuted": "Fix it, update it, keep it running.",
+  "downloadFor": "Download for {os}",
+  "otherPlatforms": "Other platforms",
+  "heroToastTitle": "Added to your library",
+  "heroToastText": "Restart Steam to start the download",
+  "tourTitle": "One window for your whole library.",
+  "tourTitleMuted": "Every tool, right where you look for it.",
+  "tour": [
+    {
+      "title": "Browse the catalog",
+      "text": "Search every game SteamTools can add, with its art, details and a single Install button."
+    },
+    {
+      "title": "Your installed games",
+      "text": "See everything you added. Update a game when new manifests land, or remove it in one click."
+    },
+    {
+      "title": "Game fixes",
+      "text": "One-click fixes for thousands of Steam titles, updated regularly."
+    },
+    {
+      "title": "Achievements",
+      "text": "Open any game on your account and manage its achievements."
+    },
+    {
+      "title": "Steam repair",
+      "text": "Clears caches, resets broken folders and restarts Steam, with every step shown as it runs."
+    }
+  ],
+  "installTitle": "Paste a link.",
+  "installTitleMuted": "SteamTools does the rest.",
+  "installSteps": [
+    {
+      "title": "Paste an AppID or a store link",
+      "text": "Store links, steam:// links and plain AppIDs all work."
+    },
+    {
+      "title": "Manifests are fetched",
+      "text": "SteamTools pulls the Lua script and depot manifests from its providers."
+    },
+    {
+      "title": "Restart Steam",
+      "text": "The game is in your library, ready to download like any other."
+    }
+  ],
+  "demoTitle": "Install a game",
+  "demoField": "AppID or Steam store link",
+  "demoButton": "Install",
+  "demoSteps": [
+    "Looking up the game",
+    "Fetching manifests",
+    "Installing files",
+    "Restarting Steam"
+  ],
+  "demoDone": "Added to your library",
+  "alsoTitle": "Small, fast, and yours.",
+  "alsoTitleMuted": "The details that make it feel right.",
+  "also": [
+    {
+      "title": "Diagnostic",
+      "text": "Checks Steam's files, folders, users, processes and disk, and tells you what is wrong."
+    },
+    {
+      "title": "Make it yours",
+      "text": "A translucent window, several accent colors, compact mode, and animations you can turn off."
+    }
+  ],
+  "downloadTitleMuted": "Free. Portable. Under {limit} MB.",
+  "hostedOnGithub": "Builds are hosted on GitHub",
+  "faqHelp": "Still stuck? Ask on Discord.",
+  "ctaTitle": "Ready when Steam is.",
+  "ctaText": "Free for Windows and Linux.",
+  "footProduct": "Product",
+  "footCommunity": "Community",
+  "footLanguage": "Language"
 }
