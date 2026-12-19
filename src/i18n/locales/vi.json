@@ -41,11 +41,6 @@
   "platformsTitle": "Tải xuống cho hệ thống của bạn.",
   "recommended": "Đề xuất cho bạn",
   "versionLabel": "Phiên bản",
-  "manifestTitle": "Manifest Steam miễn phí cho SteamTools",
-  "manifestText": "Tải script Lua và manifest depot cho mọi game từ nhiều nhà cung cấp, tất cả ở một nơi. Miễn phí, nhanh và luôn cập nhật.",
-  "manifestCta": "Mở Manilua",
-  "manifestProviders": "Nhà cung cấp",
-  "manifestMore": "và hơn nữa",
   "heading": "Bộ công cụ Steam miễn phí",
   "navFaq": "FAQ",
   "faqTitle": "Câu hỏi thường gặp",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Script Lua và manifest là gì?",
-      "a": "Script Lua và manifest kho là các tệp SteamTools dùng để thêm và cập nhật game. Bạn có thể lấy miễn phí trên Manilua (manilua.steamtools.app), nơi tập hợp nhiều nhà cung cấp."
+      "a": "Script Lua và manifest kho là các tệp SteamTools dùng để thêm và cập nhật game. Bạn có thể lấy miễn phí trên ManiLua (manilua.steamtools.app), nơi tập hợp nhiều nhà cung cấp."
     },
     {
       "q": "SteamTools hỗ trợ hệ điều hành nào?",
@@ -109,32 +104,49 @@
       "text": "Xóa bộ nhớ đệm, đặt lại các thư mục bị hỏng và khởi động lại Steam, hiển thị từng bước khi đang chạy."
     }
   ],
-  "installTitle": "Dán một liên kết.",
-  "installTitleMuted": "SteamTools lo phần còn lại.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua là SteamTools trên web.",
+  "maniluaTitleMuted": "Tệp của một trò chơi, ngay trong trình duyệt.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) cung cấp các tệp SteamTools cần để thêm một trò chơi, không cần mở ứng dụng. Đây cũng là tài khoản SteamTools của bạn: đăng nhập bằng Discord ở đó, lượt tải miễn phí mỗi ngày của bạn cũng dùng được trong ứng dụng.",
+  "maniluaSteps": [
     {
-      "title": "Dán AppID hoặc liên kết cửa hàng",
-      "text": "Liên kết cửa hàng, liên kết steam:// và AppID đơn thuần đều dùng được."
+      "title": "Tìm trò chơi",
+      "text": "Gõ tên hoặc dán AppID của nó."
     },
     {
-      "title": "Tải manifest",
-      "text": "SteamTools lấy script Lua và manifest depot từ các nhà cung cấp."
+      "title": "Chọn nguồn",
+      "text": "Mặc định là SteamTools. Ngoài ra còn có DepotBox, Hubcap và Ryuu."
     },
     {
-      "title": "Khởi động lại Steam",
-      "text": "Game đã có trong thư viện, sẵn sàng tải xuống như mọi game khác."
+      "title": "Tải tệp xuống",
+      "text": "Các manifest trong một tệp zip, hoặc script Lua. Miễn phí mỗi ngày với tài khoản Discord."
     }
   ],
-  "demoTitle": "Cài đặt game",
-  "demoField": "AppID hoặc liên kết cửa hàng Steam",
-  "demoButton": "Cài đặt",
-  "demoSteps": [
-    "Đang tìm game",
-    "Đang tải manifest",
-    "Đang cài đặt tệp",
-    "Đang khởi động lại Steam"
+  "maniluaCta": "Mở ManiLua",
+  "filesTitle": "Những gì thêm một trò chơi vào Steam",
+  "files": [
+    {
+      "title": "Script Lua",
+      "text": "Script mà SteamTools đọc: AppID của trò chơi, các depot và khóa giải mã của chúng."
+    },
+    {
+      "title": "Manifest depot",
+      "text": "Danh sách mọi tệp trong một bản build của trò chơi."
+    }
   ],
-  "demoDone": "Đã thêm vào thư viện",
+  "filesFoot": "SteamTools đọc cả hai. Sau đó Steam tải trò chơi như mọi trò chơi khác.",
+  "apiTitle": "Xây công cụ của riêng bạn trên API SteamTools.",
+  "apiTitleMuted": "Mọi thứ SteamTools dùng, chỉ với một khóa.",
+  "apiText": "Ứng dụng SteamTools và ManiLua đều chạy trên API này. Mua một khóa để có cùng các manifest, script Lua, bản sửa lỗi trò chơi và danh sách trò chơi cho ứng dụng, bot hoặc trang web của riêng bạn.",
+  "apiCta": "Mua quyền truy cập API",
+  "apiKeyNote": "Mỗi yêu cầu gửi khóa của bạn trong header x-api-key.",
+  "apiItems": [
+    "Các manifest depot của một trò chơi, trong một tệp zip.",
+    "Script Lua của trò chơi, kèm khóa depot.",
+    "Tìm trong hơn 150.000 trò chơi theo tên.",
+    "Kiểm tra trò chơi có sẵn trước khi tải xuống.",
+    "Danh sách bản sửa lỗi. /api/fixes/download gửi một bản.",
+    "Ảnh bìa của trò chơi."
+  ],
   "alsoTitle": "Nhỏ gọn, nhanh và của riêng bạn.",
   "alsoTitleMuted": "Những chi tiết tạo nên sự khác biệt.",
   "also": [

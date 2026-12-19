@@ -41,11 +41,6 @@
   "platformsTitle": "Download voor jouw systeem.",
   "recommended": "Aanbevolen voor jou",
   "versionLabel": "Versie",
-  "manifestTitle": "Gratis Steam-manifests voor SteamTools",
-  "manifestText": "Haal Lua-scripts en depot-manifests voor elke game op bij meerdere providers, allemaal op één plek. Gratis, snel en altijd up-to-date.",
-  "manifestCta": "Manilua openen",
-  "manifestProviders": "Providers",
-  "manifestMore": "en meer",
   "heading": "Gratis Steam-toolkit",
   "navFaq": "FAQ",
   "faqTitle": "Veelgestelde vragen",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Wat zijn Lua-scripts en manifests?",
-      "a": "Lua-scripts en depot-manifests zijn de bestanden die SteamTools gebruikt om games toe te voegen en bij te werken. Je haalt ze gratis op Manilua (manilua.steamtools.app), dat meerdere providers op één plek bundelt."
+      "a": "Lua-scripts en depot-manifests zijn de bestanden die SteamTools gebruikt om games toe te voegen en bij te werken. Je haalt ze gratis op ManiLua (manilua.steamtools.app), dat meerdere providers op één plek bundelt."
     },
     {
       "q": "Welke systemen ondersteunt SteamTools?",
@@ -109,32 +104,49 @@
       "text": "Wist caches, herstelt kapotte mappen en herstart Steam, en laat elke stap live zien."
     }
   ],
-  "installTitle": "Plak een link.",
-  "installTitleMuted": "SteamTools doet de rest.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua is SteamTools op het web.",
+  "maniluaTitleMuted": "De bestanden van een game, in je browser.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) geeft je de bestanden die SteamTools nodig heeft om een game toe te voegen, zonder de app te openen. Het is ook je SteamTools-account: log daar in met Discord, en je gratis dagelijkse downloads werken ook in de app.",
+  "maniluaSteps": [
     {
-      "title": "Plak een AppID of storelink",
-      "text": "Storelinks, steam://-links en losse AppID's werken allemaal."
+      "title": "Zoek een game",
+      "text": "Typ de naam of plak de AppID."
     },
     {
-      "title": "Manifests worden opgehaald",
-      "text": "SteamTools haalt het Lua-script en de depot-manifests op bij zijn providers."
+      "title": "Kies een bron",
+      "text": "SteamTools is de standaard. DepotBox, Hubcap en Ryuu zijn er ook."
     },
     {
-      "title": "Herstart Steam",
-      "text": "De game staat in je bibliotheek, klaar om te downloaden zoals elke andere."
+      "title": "Download de bestanden",
+      "text": "De manifests als één zip, of het Lua-script. Elke dag gratis met een Discord-account."
     }
   ],
-  "demoTitle": "Game installeren",
-  "demoField": "AppID of Steam-storelink",
-  "demoButton": "Installeren",
-  "demoSteps": [
-    "Game opzoeken",
-    "Manifests ophalen",
-    "Bestanden installeren",
-    "Steam herstarten"
+  "maniluaCta": "ManiLua openen",
+  "filesTitle": "Wat een game aan Steam toevoegt",
+  "files": [
+    {
+      "title": "Lua-script",
+      "text": "Het script dat SteamTools leest: de AppID van de game, de depots en hun sleutels."
+    },
+    {
+      "title": "Depot-manifest",
+      "text": "De lijst van alle bestanden van één build van de game."
+    }
   ],
-  "demoDone": "Toegevoegd aan je bibliotheek",
+  "filesFoot": "SteamTools leest ze allebei. Daarna downloadt Steam de game zoals elke andere.",
+  "apiTitle": "Bouw je eigen tool op de SteamTools-API.",
+  "apiTitleMuted": "Alles waar SteamTools op draait, achter één sleutel.",
+  "apiText": "De SteamTools-app en ManiLua draaien er allebei op. Koop een sleutel en krijg dezelfde manifests, Lua-scripts, game-fixes en gamelijst voor je eigen app, bot of website.",
+  "apiCta": "API-toegang kopen",
+  "apiKeyNote": "Elk verzoek stuurt je sleutel mee in de header x-api-key.",
+  "apiItems": [
+    "De depot-manifests van een game, als één zip.",
+    "Het Lua-script van de game, met de depot-sleutels.",
+    "Doorzoek 150.000+ games op naam.",
+    "Controleer of een game beschikbaar is voordat je hem downloadt.",
+    "De lijst met game-fixes. /api/fixes/download stuurt er een.",
+    "De coverafbeelding van de game."
+  ],
   "alsoTitle": "Klein, snel en van jou.",
   "alsoTitleMuted": "De details die het verschil maken.",
   "also": [

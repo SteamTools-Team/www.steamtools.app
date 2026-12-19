@@ -41,11 +41,6 @@
   "platformsTitle": "Scarica per il tuo sistema.",
   "recommended": "Consigliato per te",
   "versionLabel": "Versione",
-  "manifestTitle": "Manifest Steam gratuiti per SteamTools",
-  "manifestText": "Ottieni script Lua e manifest dei depot di qualsiasi gioco da più provider, tutto in un unico posto. Gratis, veloce e sempre aggiornato.",
-  "manifestCta": "Apri Manilua",
-  "manifestProviders": "Provider",
-  "manifestMore": "e altri",
   "heading": "Toolkit gratuito per Steam",
   "navFaq": "FAQ",
   "faqTitle": "Domande frequenti",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Cosa sono gli script Lua e i manifest?",
-      "a": "Gli script Lua e i manifest di depot sono i file che SteamTools usa per aggiungere e aggiornare i giochi. Puoi ottenerli gratis su Manilua (manilua.steamtools.app), che riunisce più provider in un unico posto."
+      "a": "Gli script Lua e i manifest di depot sono i file che SteamTools usa per aggiungere e aggiornare i giochi. Puoi ottenerli gratis su ManiLua (manilua.steamtools.app), che riunisce più provider in un unico posto."
     },
     {
       "q": "Quali sistemi supporta SteamTools?",
@@ -109,32 +104,49 @@
       "text": "Svuota le cache, ripristina le cartelle danneggiate e riavvia Steam, mostrando ogni passaggio in tempo reale."
     }
   ],
-  "installTitle": "Incolla un link.",
-  "installTitleMuted": "SteamTools fa il resto.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua è SteamTools sul web.",
+  "maniluaTitleMuted": "I file di un gioco, nel tuo browser.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) ti dà i file che servono a SteamTools per aggiungere un gioco, senza aprire l’app. È anche il tuo account SteamTools: accedi lì con Discord e i tuoi download gratuiti giornalieri valgono anche nell’app.",
+  "maniluaSteps": [
     {
-      "title": "Incolla un AppID o un link dello Store",
-      "text": "Funzionano i link dello Store, i link steam:// e i semplici AppID."
+      "title": "Cerca un gioco",
+      "text": "Scrivi il nome o incolla l’AppID."
     },
     {
-      "title": "Recupero dei manifest",
-      "text": "SteamTools scarica lo script Lua e i manifest dei depot dai suoi provider."
+      "title": "Scegli una fonte",
+      "text": "SteamTools è quella predefinita. Ci sono anche DepotBox, Hubcap e Ryuu."
     },
     {
-      "title": "Riavvia Steam",
-      "text": "Il gioco è nella tua libreria, pronto da scaricare come qualsiasi altro."
+      "title": "Scarica i file",
+      "text": "I manifest in un unico zip, oppure lo script Lua. Gratis ogni giorno con un account Discord."
     }
   ],
-  "demoTitle": "Installa un gioco",
-  "demoField": "AppID o link dello Store di Steam",
-  "demoButton": "Installa",
-  "demoSteps": [
-    "Ricerca del gioco",
-    "Recupero dei manifest",
-    "Installazione dei file",
-    "Riavvio di Steam"
+  "maniluaCta": "Apri ManiLua",
+  "filesTitle": "Cosa aggiunge un gioco a Steam",
+  "files": [
+    {
+      "title": "Script Lua",
+      "text": "Lo script che legge SteamTools: l’AppID del gioco, i suoi depot e le loro chiavi di decrittazione."
+    },
+    {
+      "title": "Manifest del depot",
+      "text": "L’elenco di tutti i file di una build del gioco."
+    }
   ],
-  "demoDone": "Aggiunto alla tua libreria",
+  "filesFoot": "SteamTools li legge entrambi. Poi Steam scarica il gioco come qualsiasi altro.",
+  "apiTitle": "Crea il tuo strumento sull’API di SteamTools.",
+  "apiTitleMuted": "Tutto ciò su cui gira SteamTools, con una chiave.",
+  "apiText": "L’app SteamTools e ManiLua girano entrambe su di essa. Acquista una chiave e ottieni gli stessi manifest, script Lua, correzioni di gioco ed elenco giochi per la tua app, il tuo bot o il tuo sito.",
+  "apiCta": "Acquista l’accesso all’API",
+  "apiKeyNote": "Ogni richiesta invia la tua chiave nell’header x-api-key.",
+  "apiItems": [
+    "I manifest dei depot di un gioco, in un unico zip.",
+    "Lo script Lua del gioco, con le chiavi dei depot.",
+    "Cerca tra oltre 150.000 giochi per nome.",
+    "Verifica che un gioco sia disponibile prima di scaricarlo.",
+    "L’elenco delle correzioni. /api/fixes/download ne invia una.",
+    "L’immagine di copertina del gioco."
+  ],
   "alsoTitle": "Leggero, veloce e tuo.",
   "alsoTitleMuted": "I dettagli che fanno la differenza.",
   "also": [

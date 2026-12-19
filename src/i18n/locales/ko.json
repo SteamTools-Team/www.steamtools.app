@@ -41,11 +41,6 @@
   "platformsTitle": "사용 중인 시스템에 맞게 다운로드하세요.",
   "recommended": "추천",
   "versionLabel": "버전",
-  "manifestTitle": "SteamTools용 무료 Steam 매니페스트",
-  "manifestText": "여러 제공자에서 모든 게임의 Lua 스크립트와 디포 매니페스트를 한곳에서 받으세요. 무료, 빠르고 항상 최신.",
-  "manifestCta": "Manilua 열기",
-  "manifestProviders": "제공자",
-  "manifestMore": "외 다수",
   "heading": "무료 Steam 툴킷",
   "navFaq": "FAQ",
   "faqTitle": "자주 묻는 질문",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Lua 스크립트와 매니페스트란 무엇인가요?",
-      "a": "Lua 스크립트와 디포 매니페스트는 SteamTools가 게임을 추가하고 업데이트할 때 사용하는 파일입니다. 여러 프로바이더를 한곳에 모은 Manilua(manilua.steamtools.app)에서 무료로 받을 수 있습니다."
+      "a": "Lua 스크립트와 디포 매니페스트는 SteamTools가 게임을 추가하고 업데이트할 때 사용하는 파일입니다. 여러 프로바이더를 한곳에 모은 ManiLua(manilua.steamtools.app)에서 무료로 받을 수 있습니다."
     },
     {
       "q": "SteamTools는 어떤 시스템을 지원하나요?",
@@ -109,32 +104,49 @@
       "text": "캐시를 지우고 손상된 폴더를 초기화한 뒤 Steam을 재시작하며, 모든 단계를 실시간으로 보여줍니다."
     }
   ],
-  "installTitle": "링크를 붙여넣으세요.",
-  "installTitleMuted": "나머지는 SteamTools가 처리합니다.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua는 웹에서 쓰는 SteamTools입니다.",
+  "maniluaTitleMuted": "게임 파일을 브라우저에서 바로.",
+  "maniluaText": "ManiLua(manilua.steamtools.app)는 SteamTools가 게임을 추가하는 데 필요한 파일을 앱을 열지 않고 받을 수 있는 곳입니다. SteamTools 계정이기도 해서, Discord로 로그인하면 매일 받는 무료 다운로드를 앱에서도 쓸 수 있습니다.",
+  "maniluaSteps": [
     {
-      "title": "AppID 또는 상점 링크 붙여넣기",
-      "text": "상점 링크, steam:// 링크, AppID 모두 사용할 수 있습니다."
+      "title": "게임 검색",
+      "text": "이름을 입력하거나 AppID를 붙여 넣으세요."
     },
     {
-      "title": "매니페스트 가져오기",
-      "text": "SteamTools가 제공자에게서 Lua 스크립트와 디포 매니페스트를 가져옵니다."
+      "title": "소스 선택",
+      "text": "기본값은 SteamTools입니다. DepotBox, Hubcap, Ryuu도 있습니다."
     },
     {
-      "title": "Steam 재시작",
-      "text": "게임이 라이브러리에 추가되어 다른 게임처럼 다운로드할 수 있습니다."
+      "title": "파일 다운로드",
+      "text": "매니페스트를 zip 하나로, 또는 Lua 스크립트를 받으세요. Discord 계정으로 매일 무료입니다."
     }
   ],
-  "demoTitle": "게임 설치",
-  "demoField": "AppID 또는 Steam 상점 링크",
-  "demoButton": "설치",
-  "demoSteps": [
-    "게임 찾는 중",
-    "매니페스트 가져오는 중",
-    "파일 설치 중",
-    "Steam 재시작 중"
+  "maniluaCta": "ManiLua 열기",
+  "filesTitle": "Steam에 게임을 추가하는 파일",
+  "files": [
+    {
+      "title": "Lua 스크립트",
+      "text": "SteamTools가 읽는 스크립트: 게임의 AppID, 디포, 그리고 복호화 키."
+    },
+    {
+      "title": "디포 매니페스트",
+      "text": "게임 빌드 하나에 들어 있는 모든 파일의 목록."
+    }
   ],
-  "demoDone": "라이브러리에 추가됨",
+  "filesFoot": "SteamTools가 두 파일을 읽고, Steam이 다른 게임처럼 다운로드합니다.",
+  "apiTitle": "SteamTools API로 나만의 도구를 만드세요.",
+  "apiTitleMuted": "SteamTools가 쓰는 모든 것을 키 하나로.",
+  "apiText": "SteamTools 앱과 ManiLua 모두 이 API로 동작합니다. 키를 구매하면 같은 매니페스트, Lua 스크립트, 게임 수정, 게임 목록을 나만의 앱, 봇, 웹사이트에서 쓸 수 있습니다.",
+  "apiCta": "API 이용권 구매",
+  "apiKeyNote": "모든 요청은 x-api-key 헤더로 키를 보냅니다.",
+  "apiItems": [
+    "게임의 디포 매니페스트를 zip 하나로.",
+    "디포 키가 포함된 게임의 Lua 스크립트.",
+    "150,000개 이상의 게임을 이름으로 검색.",
+    "다운로드 전에 게임을 받을 수 있는지 확인.",
+    "게임 수정 목록. /api/fixes/download로 하나를 받습니다.",
+    "게임 커버 이미지."
+  ],
   "alsoTitle": "작고, 빠르고, 내 마음대로.",
   "alsoTitleMuted": "사용감을 완성하는 디테일.",
   "also": [

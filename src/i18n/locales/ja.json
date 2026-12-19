@@ -41,11 +41,6 @@
   "platformsTitle": "お使いのシステム用にダウンロード。",
   "recommended": "おすすめ",
   "versionLabel": "バージョン",
-  "manifestTitle": "SteamTools 向け無料 Steam マニフェスト",
-  "manifestText": "複数のプロバイダーから、あらゆるゲームの Lua スクリプトとデポマニフェストをまとめて入手。無料・高速・常に最新。",
-  "manifestCta": "Manilua を開く",
-  "manifestProviders": "プロバイダー",
-  "manifestMore": "ほか",
   "heading": "無料の Steam ツールキット",
   "navFaq": "よくある質問",
   "faqTitle": "よくある質問",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Lua スクリプトとマニフェストとは？",
-      "a": "Lua スクリプトとデポマニフェストは、SteamTools がゲームを追加・更新するために使うファイルです。複数のプロバイダーをまとめた Manilua（manilua.steamtools.app）で無料で入手できます。"
+      "a": "Lua スクリプトとデポマニフェストは、SteamTools がゲームを追加・更新するために使うファイルです。複数のプロバイダーをまとめた ManiLua（manilua.steamtools.app）で無料で入手できます。"
     },
     {
       "q": "SteamTools はどのシステムに対応していますか？",
@@ -109,32 +104,49 @@
       "text": "キャッシュの消去、壊れたフォルダーのリセット、Steam の再起動を行い、各ステップを実行中に表示します。"
     }
   ],
-  "installTitle": "リンクを貼るだけ。",
-  "installTitleMuted": "あとは SteamTools にお任せ。",
-  "installSteps": [
+  "maniluaTitle": "ManiLua は Web 版の SteamTools です。",
+  "maniluaTitleMuted": "ゲームのファイルを、ブラウザで。",
+  "maniluaText": "ManiLua（manilua.steamtools.app）は、SteamTools がゲームを追加するのに必要なファイルを、アプリを開かずに入手できるサイトです。SteamTools のアカウントでもあり、Discord でログインすると、毎日の無料ダウンロードがアプリでも使えます。",
+  "maniluaSteps": [
     {
-      "title": "AppID かストアのリンクを貼り付け",
-      "text": "ストアのリンク、steam:// リンク、AppID のみ、どれでも使えます。"
+      "title": "ゲームを検索",
+      "text": "名前を入力するか、AppID を貼り付けます。"
     },
     {
-      "title": "マニフェストを取得",
-      "text": "SteamTools がプロバイダーから Lua スクリプトとデポマニフェストを取得します。"
+      "title": "ソースを選ぶ",
+      "text": "標準は SteamTools。DepotBox、Hubcap、Ryuu も選べます。"
     },
     {
-      "title": "Steam を再起動",
-      "text": "ゲームがライブラリに追加され、ほかのゲームと同じようにダウンロードできます。"
+      "title": "ファイルをダウンロード",
+      "text": "マニフェストを 1 つの zip で、または Lua スクリプトを。Discord アカウントで毎日無料です。"
     }
   ],
-  "demoTitle": "ゲームをインストール",
-  "demoField": "AppID または Steam ストアのリンク",
-  "demoButton": "インストール",
-  "demoSteps": [
-    "ゲームを検索中",
-    "マニフェストを取得中",
-    "ファイルをインストール中",
-    "Steam を再起動中"
+  "maniluaCta": "ManiLua を開く",
+  "filesTitle": "ゲームを Steam に追加するもの",
+  "files": [
+    {
+      "title": "Lua スクリプト",
+      "text": "SteamTools が読むスクリプト。ゲームの AppID、デポ、その復号キーが入っています。"
+    },
+    {
+      "title": "デポのマニフェスト",
+      "text": "ゲームの 1 つのビルドに含まれる全ファイルの一覧です。"
+    }
   ],
-  "demoDone": "ライブラリに追加しました",
+  "filesFoot": "SteamTools が両方を読み込み、Steam がほかのゲームと同じようにダウンロードします。",
+  "apiTitle": "SteamTools API で自分のツールを作る。",
+  "apiTitleMuted": "SteamTools を動かすすべてを、ひとつのキーで。",
+  "apiText": "SteamTools アプリも ManiLua もこの API で動いています。キーを購入すれば、同じマニフェスト、Lua スクリプト、ゲーム修正、ゲーム一覧を自分のアプリやボット、サイトで使えます。",
+  "apiCta": "API アクセスを購入",
+  "apiKeyNote": "各リクエストはキーを x-api-key ヘッダーで送ります。",
+  "apiItems": [
+    "ゲームのデポのマニフェストを 1 つの zip で。",
+    "ゲームの Lua スクリプト（デポのキー付き）。",
+    "150,000 以上のゲームを名前で検索。",
+    "ダウンロード前にゲームが利用できるか確認。",
+    "ゲーム修正の一覧。/api/fixes/download で 1 件取得。",
+    "ゲームのカバー画像。"
+  ],
   "alsoTitle": "軽く、速く、自分好みに。",
   "alsoTitleMuted": "使い心地を支える細かな工夫。",
   "also": [

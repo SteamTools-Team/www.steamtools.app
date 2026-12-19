@@ -41,11 +41,6 @@
   "platformsTitle": "Für dein System herunterladen.",
   "recommended": "Für dich empfohlen",
   "versionLabel": "Version",
-  "manifestTitle": "Kostenlose Steam-Manifeste für SteamTools",
-  "manifestText": "Lua-Skripte und Depot-Manifeste für jedes Spiel von mehreren Anbietern – alles an einem Ort. Kostenlos, schnell und immer aktuell.",
-  "manifestCta": "Manilua öffnen",
-  "manifestProviders": "Anbieter",
-  "manifestMore": "und mehr",
   "heading": "Kostenloses Steam-Toolkit",
   "navFaq": "FAQ",
   "faqTitle": "Häufige Fragen",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Was sind Lua-Skripte und Manifeste?",
-      "a": "Lua-Skripte und Depot-Manifeste sind die Dateien, mit denen SteamTools Spiele hinzufügt und aktualisiert. Du bekommst sie kostenlos bei Manilua (manilua.steamtools.app), das mehrere Provider an einem Ort bündelt."
+      "a": "Lua-Skripte und Depot-Manifeste sind die Dateien, mit denen SteamTools Spiele hinzufügt und aktualisiert. Du bekommst sie kostenlos bei ManiLua (manilua.steamtools.app), das mehrere Provider an einem Ort bündelt."
     },
     {
       "q": "Welche Systeme unterstützt SteamTools?",
@@ -109,32 +104,49 @@
       "text": "Leert Caches, setzt fehlerhafte Ordner zurück und startet Steam neu – jeder Schritt wird live angezeigt."
     }
   ],
-  "installTitle": "Link einfügen.",
-  "installTitleMuted": "SteamTools erledigt den Rest.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua ist SteamTools im Web.",
+  "maniluaTitleMuted": "Die Dateien eines Spiels, im Browser.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) liefert dir die Dateien, die SteamTools braucht, um ein Spiel hinzuzufügen, ohne die App zu öffnen. Es ist auch dein SteamTools-Konto: Melde dich dort mit Discord an, und deine kostenlosen täglichen Downloads gelten auch in der App.",
+  "maniluaSteps": [
     {
-      "title": "AppID oder Store-Link einfügen",
-      "text": "Store-Links, steam://-Links und reine AppIDs funktionieren."
+      "title": "Spiel suchen",
+      "text": "Gib seinen Namen ein oder füge seine AppID ein."
     },
     {
-      "title": "Manifeste werden abgerufen",
-      "text": "SteamTools holt das Lua-Skript und die Depot-Manifeste von seinen Anbietern."
+      "title": "Quelle wählen",
+      "text": "SteamTools ist voreingestellt. DepotBox, Hubcap und Ryuu gibt es auch."
     },
     {
-      "title": "Steam neu starten",
-      "text": "Das Spiel ist in deiner Bibliothek und lässt sich wie jedes andere herunterladen."
+      "title": "Dateien herunterladen",
+      "text": "Die Manifeste als ein ZIP oder das Lua-Skript. Jeden Tag kostenlos mit einem Discord-Konto."
     }
   ],
-  "demoTitle": "Spiel installieren",
-  "demoField": "AppID oder Steam-Store-Link",
-  "demoButton": "Installieren",
-  "demoSteps": [
-    "Spiel wird gesucht",
-    "Manifeste werden abgerufen",
-    "Dateien werden installiert",
-    "Steam wird neu gestartet"
+  "maniluaCta": "ManiLua öffnen",
+  "filesTitle": "Was ein Spiel zu Steam hinzufügt",
+  "files": [
+    {
+      "title": "Lua-Skript",
+      "text": "Das Skript, das SteamTools liest: die AppID des Spiels, seine Depots und deren Schlüssel."
+    },
+    {
+      "title": "Depot-Manifest",
+      "text": "Die Liste aller Dateien eines Builds des Spiels."
+    }
   ],
-  "demoDone": "Zur Bibliothek hinzugefügt",
+  "filesFoot": "SteamTools liest beide. Steam lädt das Spiel dann wie jedes andere herunter.",
+  "apiTitle": "Bau dein eigenes Tool auf der SteamTools-API.",
+  "apiTitleMuted": "Alles, worauf SteamTools läuft, hinter einem Schlüssel.",
+  "apiText": "Die SteamTools-App und ManiLua laufen beide darauf. Kauf einen Schlüssel und erhalte dieselben Manifeste, Lua-Skripte, Spiel-Fixes und dieselbe Spieleliste für deine eigene App, deinen Bot oder deine Website.",
+  "apiCta": "API-Zugang kaufen",
+  "apiKeyNote": "Jede Anfrage sendet deinen Schlüssel im Header x-api-key.",
+  "apiItems": [
+    "Die Depot-Manifeste eines Spiels, als ein ZIP.",
+    "Das Lua-Skript des Spiels, mit seinen Depot-Schlüsseln.",
+    "Durchsuche 150.000+ Spiele nach Namen.",
+    "Prüfe, ob ein Spiel verfügbar ist, bevor du es herunterlädst.",
+    "Die Liste der Spiel-Fixes. /api/fixes/download liefert einen.",
+    "Das Titelbild des Spiels."
+  ],
   "alsoTitle": "Klein, schnell und ganz deins.",
   "alsoTitleMuted": "Die Details, die den Unterschied machen.",
   "also": [

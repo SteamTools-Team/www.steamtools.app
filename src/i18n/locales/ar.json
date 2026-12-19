@@ -41,11 +41,6 @@
   "platformsTitle": "حمّل الإصدار المناسب لنظامك.",
   "recommended": "موصى به لك",
   "versionLabel": "الإصدار",
-  "manifestTitle": "ملفات Manifest مجانية من Steam لـ SteamTools",
-  "manifestText": "احصل على سكربتات Lua وملفات Manifest للمستودعات لأي لعبة من عدة مزوّدين في مكان واحد. مجاني وسريع ومحدّث دائمًا.",
-  "manifestCta": "افتح Manilua",
-  "manifestProviders": "المزوّدون",
-  "manifestMore": "والمزيد",
   "heading": "مجموعة أدوات Steam مجانية",
   "navFaq": "الأسئلة الشائعة",
   "faqTitle": "الأسئلة الشائعة",
@@ -68,7 +63,7 @@
     },
     {
       "q": "ما هي سكربتات Lua وملفات Manifest؟",
-      "a": "سكربتات Lua وملفات Manifest للمستودعات هي الملفات التي يستخدمها SteamTools لإضافة الألعاب وتحديثها. يمكنك الحصول عليها مجانًا من Manilua (manilua.steamtools.app) الذي يجمع عدة مزوّدين في مكان واحد."
+      "a": "سكربتات Lua وملفات Manifest للمستودعات هي الملفات التي يستخدمها SteamTools لإضافة الألعاب وتحديثها. يمكنك الحصول عليها مجانًا من ManiLua (manilua.steamtools.app) الذي يجمع عدة مزوّدين في مكان واحد."
     },
     {
       "q": "ما الأنظمة التي يدعمها SteamTools؟",
@@ -109,32 +104,49 @@
       "text": "يمسح ذاكرة التخزين المؤقت، ويعيد ضبط المجلدات التالفة، ويعيد تشغيل Steam، مع عرض كل خطوة أثناء تنفيذها."
     }
   ],
-  "installTitle": "الصق رابطًا.",
-  "installTitleMuted": "ويتولى SteamTools الباقي.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua هو SteamTools على الويب.",
+  "maniluaTitleMuted": "ملفات اللعبة، في متصفحك.",
+  "maniluaText": "يمنحك ManiLua (manilua.steamtools.app) الملفات التي يحتاجها SteamTools لإضافة لعبة، دون فتح التطبيق. وهو أيضًا حسابك في SteamTools: سجّل الدخول هناك عبر Discord، وستعمل تنزيلاتك اليومية المجانية في التطبيق أيضًا.",
+  "maniluaSteps": [
     {
-      "title": "الصق AppID أو رابط المتجر",
-      "text": "تعمل روابط المتجر وروابط steam:// وأرقام AppID وحدها."
+      "title": "ابحث عن لعبة",
+      "text": "اكتب اسمها أو الصق رقم AppID الخاص بها."
     },
     {
-      "title": "جلب ملفات Manifest",
-      "text": "يجلب SteamTools سكربت Lua وملفات Manifest للمستودعات من مزوّديه."
+      "title": "اختر مصدرًا",
+      "text": "SteamTools هو الافتراضي. وتتوفر أيضًا DepotBox وHubcap وRyuu."
     },
     {
-      "title": "أعد تشغيل Steam",
-      "text": "أصبحت اللعبة في مكتبتك، وجاهزة للتحميل مثل أي لعبة أخرى."
+      "title": "نزّل الملفات",
+      "text": "ملفات Manifest في ملف zip واحد، أو سكربت Lua. مجانًا كل يوم مع حساب Discord."
     }
   ],
-  "demoTitle": "تثبيت لعبة",
-  "demoField": "AppID أو رابط متجر Steam",
-  "demoButton": "تثبيت",
-  "demoSteps": [
-    "جارٍ البحث عن اللعبة",
-    "جارٍ جلب ملفات Manifest",
-    "جارٍ تثبيت الملفات",
-    "جارٍ إعادة تشغيل Steam"
+  "maniluaCta": "افتح ManiLua",
+  "filesTitle": "ما يضيف لعبة إلى Steam",
+  "files": [
+    {
+      "title": "سكربت Lua",
+      "text": "السكربت الذي يقرؤه SteamTools: رقم AppID للعبة ومستودعاتها ومفاتيح فك تشفيرها."
+    },
+    {
+      "title": "ملف Manifest للمستودع",
+      "text": "قائمة بكل ملفات إصدار واحد من اللعبة."
+    }
   ],
-  "demoDone": "أُضيفت إلى مكتبتك",
+  "filesFoot": "يقرأ SteamTools الملفين، ثم ينزّل Steam اللعبة مثل أي لعبة أخرى.",
+  "apiTitle": "ابنِ أداتك الخاصة على SteamTools API.",
+  "apiTitleMuted": "كل ما يعمل عليه SteamTools، بمفتاح واحد.",
+  "apiText": "يعمل تطبيق SteamTools و ManiLua عليها. اشترِ مفتاحًا واحصل على ملفات Manifest وسكربتات Lua وإصلاحات الألعاب وقائمة الألعاب نفسها لتطبيقك أو بوتك أو موقعك.",
+  "apiCta": "اشترِ الوصول إلى API",
+  "apiKeyNote": "يرسل كل طلب مفتاحك في الترويسة x-api-key.",
+  "apiItems": [
+    "ملفات Manifest لمستودعات اللعبة، في ملف zip واحد.",
+    "سكربت Lua للعبة، مع مفاتيح مستودعاتها.",
+    "ابحث بين أكثر من 150,000 لعبة بالاسم.",
+    "تحقّق من توفر اللعبة قبل تنزيلها.",
+    "قائمة إصلاحات الألعاب. ويرسل /api/fixes/download إصلاحًا واحدًا.",
+    "صورة غلاف اللعبة."
+  ],
   "alsoTitle": "خفيف وسريع ويناسبك.",
   "alsoTitleMuted": "تفاصيل صغيرة تصنع الفرق.",
   "also": [

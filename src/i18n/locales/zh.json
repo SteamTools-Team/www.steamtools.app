@@ -41,11 +41,6 @@
   "platformsTitle": "下载适合你系统的版本。",
   "recommended": "为你推荐",
   "versionLabel": "版本",
-  "manifestTitle": "SteamTools 免费 Steam 清单",
-  "manifestText": "从多个提供源获取任意游戏的 Lua 脚本和仓库清单，一站搞定。免费、快速、始终最新。",
-  "manifestCta": "打开 Manilua",
-  "manifestProviders": "提供源",
-  "manifestMore": "更多",
   "heading": "免费 Steam 工具包",
   "navFaq": "常见问题",
   "faqTitle": "常见问题",
@@ -68,7 +63,7 @@
     },
     {
       "q": "什么是 Lua 脚本和清单？",
-      "a": "Lua 脚本和存储库清单是 SteamTools 用来添加和更新游戏的文件。你可以在 Manilua（manilua.steamtools.app）免费获取，它汇集了多个提供源。"
+      "a": "Lua 脚本和存储库清单是 SteamTools 用来添加和更新游戏的文件。你可以在 ManiLua（manilua.steamtools.app）免费获取，它汇集了多个提供源。"
     },
     {
       "q": "SteamTools 支持哪些系统？",
@@ -109,32 +104,49 @@
       "text": "清理缓存、重置损坏的文件夹并重启 Steam，每一步都会实时显示。"
     }
   ],
-  "installTitle": "粘贴一个链接。",
-  "installTitleMuted": "剩下的交给 SteamTools。",
-  "installSteps": [
+  "maniluaTitle": "ManiLua 是网页版的 SteamTools。",
+  "maniluaTitleMuted": "在浏览器中获取游戏文件。",
+  "maniluaText": "ManiLua（manilua.steamtools.app）提供 SteamTools 添加游戏所需的文件，无需打开应用。它也是你的 SteamTools 账号：在那里用 Discord 登录，每天的免费下载次数在应用中同样有效。",
+  "maniluaSteps": [
     {
-      "title": "粘贴 AppID 或商店链接",
-      "text": "商店链接、steam:// 链接和纯 AppID 均可使用。"
+      "title": "搜索游戏",
+      "text": "输入游戏名称或粘贴它的 AppID。"
     },
     {
-      "title": "获取清单",
-      "text": "SteamTools 从各个提供源获取 Lua 脚本和仓库清单。"
+      "title": "选择来源",
+      "text": "默认是 SteamTools，也可以选 DepotBox、Hubcap 和 Ryuu。"
     },
     {
-      "title": "重启 Steam",
-      "text": "游戏已在你的库中，可以像其他游戏一样下载。"
+      "title": "下载文件",
+      "text": "清单打包为一个 zip，或下载 Lua 脚本。使用 Discord 账号每天免费。"
     }
   ],
-  "demoTitle": "安装游戏",
-  "demoField": "AppID 或 Steam 商店链接",
-  "demoButton": "安装",
-  "demoSteps": [
-    "正在查找游戏",
-    "正在获取清单",
-    "正在安装文件",
-    "正在重启 Steam"
+  "maniluaCta": "打开 ManiLua",
+  "filesTitle": "让游戏进入 Steam 的文件",
+  "files": [
+    {
+      "title": "Lua 脚本",
+      "text": "SteamTools 读取的脚本：游戏的 AppID、它的 depot 以及解密密钥。"
+    },
+    {
+      "title": "Depot 清单",
+      "text": "游戏某个版本的全部文件列表。"
+    }
   ],
-  "demoDone": "已添加到你的库",
+  "filesFoot": "SteamTools 读取这两个文件，然后 Steam 像下载其他游戏一样下载它。",
+  "apiTitle": "基于 SteamTools API 打造你自己的工具。",
+  "apiTitleMuted": "SteamTools 所依赖的一切，一把密钥即可。",
+  "apiText": "SteamTools 应用和 ManiLua 都运行在它之上。购买密钥，即可为你自己的应用、机器人或网站获取同样的清单、Lua 脚本、游戏修复和游戏列表。",
+  "apiCta": "购买 API 访问",
+  "apiKeyNote": "每个请求都在 x-api-key 请求头中发送你的密钥。",
+  "apiItems": [
+    "一款游戏的 depot 清单，打包为一个 zip。",
+    "游戏的 Lua 脚本，附带 depot 密钥。",
+    "按名称搜索 150,000+ 款游戏。",
+    "下载前检查游戏是否可用。",
+    "游戏修复列表。/api/fixes/download 发送其中一个。",
+    "游戏封面图片。"
+  ],
   "alsoTitle": "小巧、快速，由你掌控。",
   "alsoTitleMuted": "细节之处，恰到好处。",
   "also": [

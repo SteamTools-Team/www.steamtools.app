@@ -482,14 +482,14 @@ html.js [data-hero-in].is-in, html.js .app-toast.is-in { animation: none; opacit
 /* ── Sections ────────────────────────────────────────────────── */
 .section { padding-top: var(--section); }
 .section-head { max-width: 920px; margin-bottom: clamp(40px, 2rem + 2vw, 64px); }
-.section-head h2, .install-copy h2, .faq-head h2, .cta h2 {
+.section-head h2, .manilua-copy h2, .faq-head h2, .cta h2 {
   font-size: var(--fs-h2);
   line-height: 1.08;
   font-weight: 640;
   letter-spacing: -0.038em;
 }
-.section-head h2 .muted, .install-copy h2 .muted { display: block; }
-.install-copy h2 { font-size: clamp(1.875rem, 1.3rem + 1.4vw, 2.625rem); }
+.section-head h2 .muted, .manilua-copy h2 .muted { display: block; }
+.section-lead { margin-top: var(--sp-5); max-width: 640px; color: var(--text-2); font-size: var(--fs-lead); line-height: 1.55; }
 
 /* ── Tour ────────────────────────────────────────────────────── */
 .tour-grid {
@@ -596,184 +596,60 @@ html.js [data-hero-in].is-in, html.js .app-toast.is-in { animation: none; opacit
   pointer-events: auto;
 }
 
-/* ── Install ─────────────────────────────────────────────────── */
-.install-grid {
+/* ── ManiLua ─────────────────────────────────────────────────── */
+.manilua-grid {
   display: grid;
-  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
   gap: clamp(40px, 6vw, 96px);
   align-items: center;
 }
-.steps { list-style: none; margin-top: var(--sp-10); display: flex; flex-direction: column; gap: var(--sp-6); }
-.step { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--sp-4); }
-.step-num {
-  width: 28px; height: 28px;
-  display: grid; place-items: center;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  box-shadow: inset 0 0 0 1px rgb(110 95 216 / 0.3);
-  color: var(--accent-ink);
-  font-size: 12px;
-  font-weight: 600;
-}
-.step h3 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: -0.02em; line-height: 28px; }
+/* The three moves on ManiLua: plain rows with hairlines, no numbers */
+.steps { list-style: none; margin-top: var(--sp-8); }
+.step { padding-block: var(--sp-4); box-shadow: inset 0 1px 0 var(--rim); }
+.step:last-child { box-shadow: inset 0 1px 0 var(--rim), inset 0 -1px 0 var(--rim); }
+.step h3 { font-size: var(--fs-h3); font-weight: 600; letter-spacing: -0.02em; }
 .step p { color: var(--text-2); font-size: var(--fs-sm); margin-top: 2px; }
+.manilua-cta { margin-top: var(--sp-8); }
 
-.providers {
-  margin-top: var(--sp-10);
-  padding-top: var(--sp-8);
-  box-shadow: 0 -1px 0 var(--rim);
+/* The two files a game needs: objects, so a card */
+.files {
+  padding: var(--sp-6);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--rim), var(--highlight);
 }
-.providers-title { font-weight: 600; letter-spacing: -0.015em; }
-.providers-text { margin-top: var(--sp-1); color: var(--text-2); font-size: var(--fs-sm); }
-.provider-list { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); list-style: none; margin: var(--sp-4) 0 var(--sp-5); }
-.provider-list li {
-  height: 28px;
-  display: inline-flex;
-  align-items: center;
-  padding: 0 10px;
-  border-radius: var(--r-sm);
-  background: var(--surface-strong);
-  box-shadow: inset 0 0 0 1px var(--rim);
-  font-size: var(--fs-xs);
-  font-weight: 500;
-}
-.provider-list .provider-more { background: none; box-shadow: none; color: var(--text-3); padding: 0 2px; }
+.files-title { font-weight: 600; letter-spacing: -0.015em; }
+.file-list { list-style: none; margin-top: var(--sp-4); }
+.file { padding-block: var(--sp-5); box-shadow: inset 0 1px 0 var(--rim); }
+.file-chip { max-width: 100%; }
+.file-chip .mono { overflow: hidden; text-overflow: ellipsis; }
+.file h3 { margin-top: var(--sp-3); font-size: var(--fs-h3); font-weight: 600; letter-spacing: -0.02em; }
+.file p { margin-top: var(--sp-1); color: var(--text-2); font-size: var(--fs-sm); }
+.files-foot { padding-top: var(--sp-5); box-shadow: inset 0 1px 0 var(--rim); color: var(--text-3); font-size: var(--fs-sm); }
 
-/* The replay: a slice of the app's Install page, drawn in HTML */
-.demo {
-  border-radius: var(--r-window);
-  /* The app's install dialog in translucent mode: frosted over the wallpaper */
-  background: rgb(28 28 31 / 0.66);
-  -webkit-backdrop-filter: blur(40px);
-  backdrop-filter: blur(40px);
-  box-shadow: var(--shadow-window);
-  overflow: hidden;
-  font-size: 13px;
-  line-height: 1.45;
-  text-align: start;
+/* ── SteamTools API ──────────────────────────────────────────── */
+.api-head {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: var(--sp-8) clamp(32px, 5vw, 80px);
+  align-items: end;
 }
-.demo-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 44px;
-  padding: 0 var(--sp-5);
-  box-shadow: 0 1px 0 var(--rim);
-}
-.demo-bar-title { font-weight: 600; font-size: 14px; }
-.demo-bar-controls { display: flex; gap: 18px; }
-.demo-bar-controls i { width: 10px; height: 1px; background: var(--text-3); }
-.demo-bar-controls i + i { height: 10px; background: none; position: relative; }
-.demo-bar-controls i + i::before, .demo-bar-controls i + i::after {
-  content: ""; position: absolute; left: -1px; top: 4.5px; width: 12px; height: 1px; background: var(--text-3);
-}
-.demo-bar-controls i + i::before { transform: rotate(45deg); }
-.demo-bar-controls i + i::after { transform: rotate(-45deg); }
-.demo-body { padding: var(--sp-5); display: flex; flex-direction: column; gap: var(--sp-3); }
-.demo-label { color: var(--text-2); font-size: 12px; font-weight: 500; }
-.demo-row { display: flex; gap: var(--sp-2); }
-.demo-input {
-  flex: 1;
-  min-width: 0;
-  height: 38px;
-  display: flex;
-  align-items: center;
-  padding: 0 12px;
-  border-radius: var(--r-sm);
-  background: rgb(0 0 0 / 0.28);
-  box-shadow: inset 0 0 0 1px var(--rim);
-  font-size: 12.5px;
-  white-space: nowrap;
-  overflow: hidden;
-}
-/* Fades the end of a long link instead of cutting it hard (not while typing,
-   when the field follows the caret) */
-.demo:not([data-phase="type"]) .demo-input { mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent calc(100% - 6px)); }
-.demo[data-phase="type"] .demo-input { box-shadow: inset 0 0 0 1px var(--accent-ring), 0 0 0 3px rgb(110 95 216 / 0.18); }
-.demo-caret { width: 1.5px; height: 16px; margin-inline-start: 1px; background: var(--text); opacity: 0; }
-.demo[data-phase="type"] .demo-caret { opacity: 1; animation: caret 1s steps(2) infinite; }
-@keyframes caret { 50% { opacity: 0; } }
-.demo-btn {
-  height: 38px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0 14px;
-  border-radius: var(--r-sm);
-  background: var(--accent);
-  color: #fff;
-  font-weight: 560;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16);
-  transition: transform 160ms var(--ease), filter 160ms var(--ease);
-}
-.demo-btn svg { width: 14px; height: 14px; }
-.demo[data-phase="press"] .demo-btn { transform: scale(0.96); filter: brightness(1.15); }
+.api-head h2 { font-size: var(--fs-h2); line-height: 1.08; font-weight: 640; letter-spacing: -0.038em; }
+.api-head h2 .muted { display: block; }
+.api-buy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-3); }
+.api-key-note { color: var(--text-3); font-size: var(--fs-xs); }
 
-.demo-steps { list-style: none; margin-top: var(--sp-2); border-radius: var(--r-md); box-shadow: inset 0 0 0 1px var(--rim); }
-.demo-step {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  height: 40px;
-  padding: 0 var(--sp-4);
-  color: var(--text-3);
-  transition: color var(--dur) var(--ease);
+.api-spec { margin-top: clamp(40px, 2rem + 2vw, 64px); border-top: 1px solid var(--rim); }
+.api-row {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: var(--sp-6);
+  padding-block: var(--sp-5);
+  border-bottom: 1px solid var(--rim);
 }
-.demo-step + .demo-step { box-shadow: inset 0 1px 0 var(--rim); }
-.demo-state {
-  position: relative;
-  width: 18px; height: 18px;
-  display: grid; place-items: center;
-  border-radius: 50%;
-  box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.16);
-  color: var(--green);
-  transition: background-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
-}
-/* The check fades in by opacity: a currentColor stroke going from transparent
-   does not always repaint in Chromium */
-.demo-state svg { width: 11px; height: 11px; opacity: 0; transition: opacity var(--dur) var(--ease); }
-.demo-step.is-done .demo-state svg,
-html:not(.js) .demo-state svg,
-.demo[data-phase="static"] .demo-state svg { opacity: 1; }
-.demo-step.is-running { color: var(--text); }
-.demo-step.is-running .demo-state { box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.1); }
-.demo-step.is-running .demo-state::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  border: 1.5px solid transparent;
-  border-top-color: var(--accent-ink);
-  animation: spin 0.8s linear infinite;
-}
-.demo-step.is-done { color: var(--text-2); }
-.demo-step.is-done .demo-state { background: rgb(76 195 138 / 0.16); box-shadow: none; }
-@keyframes spin { to { transform: rotate(360deg); } }
-
-.demo-result {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-4);
-  margin-top: var(--sp-2);
-  padding: var(--sp-3);
-  border-radius: var(--r-md);
-  background: var(--surface-strong);
-  box-shadow: inset 0 0 0 1px var(--rim);
-  opacity: 0;
-  transform: translateY(6px);
-  transition: opacity 500ms var(--ease-out), transform 600ms var(--ease-out);
-}
-.demo[data-phase="done"] .demo-result { opacity: 1; transform: none; }
-.demo-cover { width: 92px; height: auto; aspect-ratio: 182 / 85; border-radius: 6px; object-fit: cover; }
-.demo-game { display: flex; flex-direction: column; min-width: 0; }
-.demo-game strong { font-weight: 600; }
-.demo-game .mono { color: var(--text-3); font-size: 12px; }
-.demo-done { display: inline-flex; align-items: center; gap: 6px; margin-inline-start: auto; color: var(--green); font-weight: 500; white-space: nowrap; }
-.demo-done svg { width: 14px; height: 14px; }
-/* Without JS or with reduced motion: the finished state */
-html:not(.js) .demo-result, .demo[data-phase="static"] .demo-result { opacity: 1; transform: none; }
-html:not(.js) .demo-step, .demo[data-phase="static"] .demo-step { color: var(--text-2); }
-html:not(.js) .demo-state, .demo[data-phase="static"] .demo-state { background: rgb(76 195 138 / 0.16); box-shadow: none; }
+.api-row dt { display: flex; align-items: baseline; gap: var(--sp-3); min-width: 0; overflow-wrap: anywhere; font-size: var(--fs-sm); color: var(--text); }
+.api-method { color: var(--text-3); font-size: 12px; }
+.api-row dd { color: var(--text-2); }
 
 /* ── Also in the box ─────────────────────────────────────────── */
 .also-list { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-8); }
@@ -1020,7 +896,7 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .app-toast { min-width: 0; padding: 10px 14px 10px 10px; bottom: 2.5%; }
   .app-toast-text strong { font-size: var(--fs-xs); }
   .app-toast-text span { font-size: 11.5px; }
-  .install-grid, .faq-grid { grid-template-columns: minmax(0, 1fr); }
+  .manilua-grid, .faq-grid, .api-head { grid-template-columns: minmax(0, 1fr); }
   .faq-head { position: static; }
   .also-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -1052,7 +928,7 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .platforms { grid-template-columns: minmax(0, 1fr); }
   .platform { padding: var(--sp-6); }
   .platform-btn { align-self: stretch; }
-  .demo-done { display: none; }
+  .api-row { grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
 }
 @media (max-width: 520px) {
   .also-list { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }

@@ -7,11 +7,10 @@ import shotInstalled from '../assets/shots/installed.webp';
 import shotFixes from '../assets/shots/gamefixes.webp';
 import shotAchievements from '../assets/shots/achievements.webp';
 import shotRepair from '../assets/shots/repair.webp';
-import capsule from '../assets/shots/capsule.webp';
 import AppWindow from './AppWindow.astro';
 import Icon from './Icon.astro';
 import { getTranslation, type Locale } from '../i18n';
-import { getRelease, links, manifestProviders, platforms, releaseDateApi, type Os } from '../site';
+import { getRelease, links, platforms, releaseDateApi, type Os } from '../site';
 
 interface Props {
   locale: Locale;
@@ -59,6 +58,10 @@ const also = [
 const appAccents = ['#6e5fd8', '#2f6fe0', '#13877a', '#f0b44c', '#d14a67', '#e4e4e7'];
 
 const demoApp = { name: 'ELDEN RING', appid: '1245620' };
+/** ManiLua card: the two files of the same game (depot 1245621 of ELDEN RING). */
+/** SteamTools API: real routes of api.steamtools.app, same order as t.apiItems. */
+const apiEndpoints = ['/api/manifest/{appid}', '/api/lua/{appid}', '/api/search?term=', '/api/availability/{appid}', '/api/fixes', '/api/game-image/{appid}'];
+const demoFiles = [`${demoApp.appid}.lua`, '1245621_3804862317402758811.manifest'];
 ---
 <!-- ═══ Hero: what it is, the download, then the app itself ═══ -->
 <section class="hero">
@@ -172,72 +175,6 @@ const demoApp = { name: 'ELDEN RING', appid: '1245620' };
   </div>
 </section>
 
-<!-- ═══ How an install works: steps + a live replay of the app ═══ -->
-<section class="section install" id="how">
-  <div class="wrap install-grid">
-    <div class="install-copy">
-      <h2 data-reveal>{t.installTitle} <span class="muted">{t.installTitleMuted}</span></h2>
-      <ol class="steps">
-        {t.installSteps.map((step, i) => (
-          <li class="step" data-reveal style={`--d:${i}`}>
-            <span class="step-num mono" aria-hidden="true">{i + 1}</span>
-            <div>
-              <h3>{step.title}</h3>
-              <p>{step.text}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
-      <div class="providers" data-reveal>
-        <p class="providers-title">{t.manifestTitle}</p>
-        <p class="providers-text">{t.manifestText}</p>
-        <ul class="provider-list" aria-label={t.manifestProviders}>
-          {manifestProviders.map((p) => <li>{p}</li>)}
-          <li class="provider-more">{t.manifestMore}</li>
-        </ul>
-        <a class="link-arrow" href={links.manifest} target="_blank" rel="noopener">
-          {t.manifestCta}
-          <Icon name="external" />
-        </a>
-      </div>
-    </div>
-
-    <div class="demo-wrap" data-reveal>
-      <div class="demo" data-demo aria-hidden="true">
-        <div class="demo-bar">
-          <span class="demo-bar-title">{t.demoTitle}</span>
-          <span class="demo-bar-controls"><i></i><i></i></span>
-        </div>
-        <div class="demo-body">
-          <span class="demo-label">{t.demoField}</span>
-          <div class="demo-row">
-            <span class="demo-input mono" dir="ltr">
-              <span data-demo-type data-text={`store.steampowered.com/app/${demoApp.appid}`}></span><span class="demo-caret"></span>
-            </span>
-            <span class="demo-btn"><Icon name="download" />{t.demoButton}</span>
-          </div>
-          <ol class="demo-steps">
-            {t.demoSteps.map((s) => (
-              <li class="demo-step">
-                <span class="demo-state"><Icon name="check" /></span>
-                <span>{s}</span>
-              </li>
-            ))}
-          </ol>
-          <div class="demo-result">
-            <Image class="demo-cover" src={capsule} alt="" width={182} height={85} densities={[1, 2]} />
-            <span class="demo-game">
-              <strong>{demoApp.name}</strong>
-              <span class="mono">{demoApp.appid}</span>
-            </span>
-            <span class="demo-done"><Icon name="check" />{t.demoDone}</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ═══ Also in the box: a plain list, no cards ═══ -->
 <section class="section also">
   <div class="wrap">
@@ -297,6 +234,69 @@ const demoApp = { name: 'ELDEN RING', appid: '1245620' };
       <span class="verified"><Icon name="verified" />{t.verified}</span>
       <a href={links.github} target="_blank" rel="noopener noreferrer">{t.hostedOnGithub}<Icon name="external" /></a>
     </p>
+  </div>
+</section>
+
+<!-- ═══ ManiLua: the two files a game needs, in the browser ═══ -->
+<section class="section manilua" id="manilua">
+  <div class="wrap manilua-grid">
+    <div class="manilua-copy">
+      <h2 data-reveal>{t.maniluaTitle} <span class="muted">{t.maniluaTitleMuted}</span></h2>
+      <p class="section-lead" data-reveal>{t.maniluaText}</p>
+      <ol class="steps">
+        {t.maniluaSteps.map((step, i) => (
+          <li class="step" data-reveal style={`--d:${i}`}>
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
+      <a class="link-arrow manilua-cta" href={links.manifest} target="_blank" rel="noopener" data-reveal>
+        {t.maniluaCta}
+        <Icon name="external" />
+      </a>
+    </div>
+
+    <div class="files" data-reveal>
+      <p class="files-title">{t.filesTitle}</p>
+      <ul class="file-list">
+        {t.files.map((file, i) => (
+          <li class="file">
+            <span class="proof-chip file-chip" dir="ltr"><span class="mono">{demoFiles[i]}</span></span>
+            <h3>{file.title}</h3>
+            <p>{file.text}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="files-foot">{t.filesFoot}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SteamTools API: sold to people who build their own tool ═══ -->
+<section class="section api" id="api">
+  <div class="wrap">
+    <header class="api-head">
+      <div data-reveal>
+        <h2>{t.apiTitle} <span class="muted">{t.apiTitleMuted}</span></h2>
+        <p class="section-lead">{t.apiText}</p>
+      </div>
+      <div class="api-buy" data-reveal>
+        <a class="btn btn-primary btn-lg" href={links.shop} target="_blank" rel="noopener">
+          {t.apiCta}
+          <Icon name="external" />
+        </a>
+        <p class="api-key-note">{t.apiKeyNote}</p>
+      </div>
+    </header>
+    <dl class="api-spec">
+      {apiEndpoints.map((path, i) => (
+        <div class="api-row" data-reveal style={`--d:${i}`}>
+          <dt class="mono" dir="ltr"><span class="api-method">GET</span>{path}</dt>
+          <dd>{t.apiItems[i]}</dd>
+        </div>
+      ))}
+    </dl>
   </div>
 </section>
 

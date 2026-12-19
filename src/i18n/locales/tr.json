@@ -41,11 +41,6 @@
   "platformsTitle": "Sisteminiz için indirin.",
   "recommended": "Sizin için önerilen",
   "versionLabel": "Sürüm",
-  "manifestTitle": "SteamTools için ücretsiz Steam manifestleri",
-  "manifestText": "Herhangi bir oyun için Lua betiklerini ve depo manifestlerini birden fazla sağlayıcıdan tek yerde alın. Ücretsiz, hızlı ve her zaman güncel.",
-  "manifestCta": "Manilua’yı aç",
-  "manifestProviders": "Sağlayıcılar",
-  "manifestMore": "ve daha fazlası",
   "heading": "Ücretsiz Steam araç takımı",
   "navFaq": "SSS",
   "faqTitle": "Sık sorulan sorular",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Lua betikleri ve manifestler nedir?",
-      "a": "Lua betikleri ve depot manifestleri, SteamTools'un oyun eklemek ve güncellemek için kullandığı dosyalardır. Bunları birden fazla sağlayıcıyı tek yerde toplayan Manilua'dan (manilua.steamtools.app) ücretsiz alabilirsiniz."
+      "a": "Lua betikleri ve depot manifestleri, SteamTools'un oyun eklemek ve güncellemek için kullandığı dosyalardır. Bunları birden fazla sağlayıcıyı tek yerde toplayan ManiLua'dan (manilua.steamtools.app) ücretsiz alabilirsiniz."
     },
     {
       "q": "SteamTools hangi sistemleri destekler?",
@@ -109,32 +104,49 @@
       "text": "Önbellekleri temizler, bozuk klasörleri sıfırlar ve Steam'i yeniden başlatır; her adım çalışırken gösterilir."
     }
   ],
-  "installTitle": "Bir bağlantı yapıştırın.",
-  "installTitleMuted": "Gerisini SteamTools halleder.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua, web’deki SteamTools’tur.",
+  "maniluaTitleMuted": "Bir oyunun dosyaları, tarayıcınızda.",
+  "maniluaText": "ManiLua (manilua.steamtools.app), SteamTools’un bir oyunu eklemek için ihtiyaç duyduğu dosyaları uygulamayı açmadan verir. Aynı zamanda SteamTools hesabınızdır: orada Discord ile giriş yapın, ücretsiz günlük indirmeleriniz uygulamada da geçerli olur.",
+  "maniluaSteps": [
     {
-      "title": "AppID veya mağaza bağlantısı yapıştırın",
-      "text": "Mağaza bağlantıları, steam:// bağlantıları ve düz AppID'lerin hepsi çalışır."
+      "title": "Bir oyun arayın",
+      "text": "Adını yazın veya AppID’sini yapıştırın."
     },
     {
-      "title": "Manifestler alınır",
-      "text": "SteamTools, Lua betiğini ve depo manifestlerini sağlayıcılarından çeker."
+      "title": "Bir kaynak seçin",
+      "text": "Varsayılan SteamTools. DepotBox, Hubcap ve Ryuu da var."
     },
     {
-      "title": "Steam'i yeniden başlatın",
-      "text": "Oyun artık kütüphanenizde, diğerleri gibi indirilmeye hazır."
+      "title": "Dosyaları indirin",
+      "text": "Manifestler tek bir zip olarak ya da Lua betiği. Discord hesabıyla her gün ücretsiz."
     }
   ],
-  "demoTitle": "Oyun yükle",
-  "demoField": "AppID veya Steam mağaza bağlantısı",
-  "demoButton": "Yükle",
-  "demoSteps": [
-    "Oyun aranıyor",
-    "Manifestler alınıyor",
-    "Dosyalar yükleniyor",
-    "Steam yeniden başlatılıyor"
+  "maniluaCta": "ManiLua’yı aç",
+  "filesTitle": "Bir oyunu Steam’e ne ekler",
+  "files": [
+    {
+      "title": "Lua betiği",
+      "text": "SteamTools’un okuduğu betik: oyunun AppID’si, depoları ve şifre çözme anahtarları."
+    },
+    {
+      "title": "Depo manifesti",
+      "text": "Oyunun bir sürümündeki tüm dosyaların listesi."
+    }
   ],
-  "demoDone": "Kütüphanenize eklendi",
+  "filesFoot": "SteamTools ikisini de okur. Ardından Steam oyunu diğerleri gibi indirir.",
+  "apiTitle": "SteamTools API’si üzerinde kendi aracınızı kurun.",
+  "apiTitleMuted": "SteamTools’un üzerinde çalıştığı her şey, tek anahtarla.",
+  "apiText": "SteamTools uygulaması ve ManiLua bunun üzerinde çalışır. Bir anahtar satın alın; aynı manifestleri, Lua betiklerini, oyun düzeltmelerini ve oyun listesini kendi uygulamanız, botunuz veya siteniz için alın.",
+  "apiCta": "API erişimi satın al",
+  "apiKeyNote": "Her istek anahtarınızı x-api-key başlığında gönderir.",
+  "apiItems": [
+    "Bir oyunun depo manifestleri, tek bir zip olarak.",
+    "Oyunun Lua betiği, depo anahtarlarıyla.",
+    "150.000+ oyunu ada göre arayın.",
+    "İndirmeden önce bir oyunun mevcut olup olmadığını kontrol edin.",
+    "Oyun düzeltmeleri listesi. /api/fixes/download birini gönderir.",
+    "Oyunun kapak görseli."
+  ],
   "alsoTitle": "Küçük, hızlı ve sizin.",
   "alsoTitleMuted": "Farkı yaratan ayrıntılar.",
   "also": [

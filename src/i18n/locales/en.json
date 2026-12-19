@@ -41,11 +41,6 @@
   "platformsTitle": "Download for your system.",
   "recommended": "Recommended for you",
   "versionLabel": "Version",
-  "manifestTitle": "Free Steam manifests for SteamTools",
-  "manifestText": "Grab Lua scripts and depot manifests for any game from multiple providers, all in one place. Free, fast and always up to date.",
-  "manifestCta": "Open Manilua",
-  "manifestProviders": "Providers",
-  "manifestMore": "& more",
   "heading": "Free Steam Toolkit",
   "navFaq": "FAQ",
   "faqTitle": "Frequently asked questions",
@@ -68,7 +63,7 @@
     },
     {
       "q": "What are Lua scripts and manifests?",
-      "a": "Lua scripts and depot manifests are the files SteamTools uses to add and update games. You can get them for free from Manilua (manilua.steamtools.app), which gathers several providers in one place."
+      "a": "Lua scripts and depot manifests are the files SteamTools uses to add and update games. You can get them for free from ManiLua (manilua.steamtools.app), which gathers several providers in one place."
     },
     {
       "q": "Which systems does SteamTools support?",
@@ -109,32 +104,49 @@
       "text": "Clears caches, resets broken folders and restarts Steam, with every step shown as it runs."
     }
   ],
-  "installTitle": "Paste a link.",
-  "installTitleMuted": "SteamTools does the rest.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua is SteamTools on the web.",
+  "maniluaTitleMuted": "A game's files, in your browser.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) gives you the files SteamTools needs to add a game, without opening the app. It is also your SteamTools account: sign in there with Discord, and your free daily downloads work in the app too.",
+  "maniluaSteps": [
     {
-      "title": "Paste an AppID or a store link",
-      "text": "Store links, steam:// links and plain AppIDs all work."
+      "title": "Search for a game",
+      "text": "Type its name or paste its AppID."
     },
     {
-      "title": "Manifests are fetched",
-      "text": "SteamTools pulls the Lua script and depot manifests from its providers."
+      "title": "Pick a source",
+      "text": "SteamTools is the default. DepotBox, Hubcap and Ryuu are there too."
     },
     {
-      "title": "Restart Steam",
-      "text": "The game is in your library, ready to download like any other."
+      "title": "Download the files",
+      "text": "The manifests as one zip, or the Lua script. Free every day with a Discord account."
     }
   ],
-  "demoTitle": "Install a game",
-  "demoField": "AppID or Steam store link",
-  "demoButton": "Install",
-  "demoSteps": [
-    "Looking up the game",
-    "Fetching manifests",
-    "Installing files",
-    "Restarting Steam"
+  "maniluaCta": "Open ManiLua",
+  "filesTitle": "What adds a game to Steam",
+  "files": [
+    {
+      "title": "Lua script",
+      "text": "The script SteamTools reads: the game's AppID, its depots and their decryption keys."
+    },
+    {
+      "title": "Depot manifest",
+      "text": "The list of every file in one build of the game."
+    }
   ],
-  "demoDone": "Added to your library",
+  "filesFoot": "SteamTools reads both. Steam then downloads the game like any other.",
+  "apiTitle": "Build your own tool on the SteamTools API.",
+  "apiTitleMuted": "Everything SteamTools runs on, behind one key.",
+  "apiText": "The SteamTools app and ManiLua both run on it. Buy a key and get the same manifests, Lua scripts, game fixes and game list for your own app, bot or website.",
+  "apiCta": "Buy API access",
+  "apiKeyNote": "Every request sends your key in the x-api-key header.",
+  "apiItems": [
+    "The depot manifests of a game, as one zip.",
+    "The game's Lua script, with its depot keys.",
+    "Search 150,000+ games by name.",
+    "Check that a game is available before you download it.",
+    "The game fixes list. /api/fixes/download sends one.",
+    "The game's cover image."
+  ],
   "alsoTitle": "Small, fast, and yours.",
   "alsoTitleMuted": "The details that make it feel right.",
   "also": [

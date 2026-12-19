@@ -41,11 +41,6 @@
   "platformsTitle": "Pobierz dla swojego systemu.",
   "recommended": "Polecane dla Ciebie",
   "versionLabel": "Wersja",
-  "manifestTitle": "Darmowe manifesty Steam dla SteamTools",
-  "manifestText": "Pobieraj skrypty Lua i manifesty depotów do dowolnej gry od wielu dostawców — wszystko w jednym miejscu. Za darmo, szybko i zawsze aktualnie.",
-  "manifestCta": "Otwórz Manilua",
-  "manifestProviders": "Dostawcy",
-  "manifestMore": "i więcej",
   "heading": "Darmowy zestaw narzędzi Steam",
   "navFaq": "FAQ",
   "faqTitle": "Najczęstsze pytania",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Czym są skrypty Lua i manifesty?",
-      "a": "Skrypty Lua i manifesty depot to pliki, których SteamTools używa do dodawania i aktualizowania gier. Możesz je pobrać za darmo w Manilua (manilua.steamtools.app), które łączy kilku dostawców w jednym miejscu."
+      "a": "Skrypty Lua i manifesty depot to pliki, których SteamTools używa do dodawania i aktualizowania gier. Możesz je pobrać za darmo w ManiLua (manilua.steamtools.app), które łączy kilku dostawców w jednym miejscu."
     },
     {
       "q": "Jakie systemy obsługuje SteamTools?",
@@ -109,32 +104,49 @@
       "text": "Czyści pamięć podręczną, resetuje uszkodzone foldery i uruchamia ponownie Steam, pokazując na bieżąco każdy krok."
     }
   ],
-  "installTitle": "Wklej link.",
-  "installTitleMuted": "SteamTools zajmie się resztą.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua to SteamTools w sieci.",
+  "maniluaTitleMuted": "Pliki gry, w przeglądarce.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) daje ci pliki, których SteamTools potrzebuje, aby dodać grę, bez otwierania aplikacji. To także twoje konto SteamTools: zaloguj się tam przez Discord, a twoje darmowe dzienne pobrania działają też w aplikacji.",
+  "maniluaSteps": [
     {
-      "title": "Wklej AppID lub link do sklepu",
-      "text": "Działają linki do sklepu, linki steam:// i same AppID."
+      "title": "Wyszukaj grę",
+      "text": "Wpisz jej nazwę lub wklej jej AppID."
     },
     {
-      "title": "Pobieranie manifestów",
-      "text": "SteamTools pobiera skrypt Lua i manifesty depotów od swoich dostawców."
+      "title": "Wybierz źródło",
+      "text": "Domyślnie SteamTools. Są też DepotBox, Hubcap i Ryuu."
     },
     {
-      "title": "Uruchom ponownie Steam",
-      "text": "Gra jest w Twojej bibliotece i można ją pobrać jak każdą inną."
+      "title": "Pobierz pliki",
+      "text": "Manifesty w jednym zipie albo skrypt Lua. Za darmo każdego dnia z kontem Discord."
     }
   ],
-  "demoTitle": "Zainstaluj grę",
-  "demoField": "AppID lub link do sklepu Steam",
-  "demoButton": "Zainstaluj",
-  "demoSteps": [
-    "Wyszukiwanie gry",
-    "Pobieranie manifestów",
-    "Instalowanie plików",
-    "Ponowne uruchamianie Steam"
+  "maniluaCta": "Otwórz ManiLua",
+  "filesTitle": "Co dodaje grę do Steam",
+  "files": [
+    {
+      "title": "Skrypt Lua",
+      "text": "Skrypt, który czyta SteamTools: AppID gry, jej depoty i ich klucze deszyfrujące."
+    },
+    {
+      "title": "Manifest depotu",
+      "text": "Lista wszystkich plików jednej wersji gry."
+    }
   ],
-  "demoDone": "Dodano do biblioteki",
+  "filesFoot": "SteamTools czyta oba. Potem Steam pobiera grę jak każdą inną.",
+  "apiTitle": "Zbuduj własne narzędzie na API SteamTools.",
+  "apiTitleMuted": "Wszystko, na czym działa SteamTools, za jednym kluczem.",
+  "apiText": "Aplikacja SteamTools i ManiLua działają na nim. Kup klucz i otrzymaj te same manifesty, skrypty Lua, naprawy gier i listę gier dla własnej aplikacji, bota lub strony.",
+  "apiCta": "Kup dostęp do API",
+  "apiKeyNote": "Każde żądanie wysyła twój klucz w nagłówku x-api-key.",
+  "apiItems": [
+    "Manifesty depotów gry, w jednym zipie.",
+    "Skrypt Lua gry, z kluczami depotów.",
+    "Wyszukuj ponad 150 000 gier po nazwie.",
+    "Sprawdź, czy gra jest dostępna, zanim ją pobierzesz.",
+    "Lista napraw gier. /api/fixes/download wysyła jedną.",
+    "Okładka gry."
+  ],
   "alsoTitle": "Lekki, szybki i Twój.",
   "alsoTitleMuted": "Szczegóły, które robią różnicę.",
   "also": [

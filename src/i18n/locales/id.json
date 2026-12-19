@@ -41,11 +41,6 @@
   "platformsTitle": "Unduh untuk sistem Anda.",
   "recommended": "Direkomendasikan untuk Anda",
   "versionLabel": "Versi",
-  "manifestTitle": "Manifest Steam gratis untuk SteamTools",
-  "manifestText": "Dapatkan skrip Lua dan manifest depot untuk game apa pun dari berbagai penyedia, semuanya di satu tempat. Gratis, cepat, dan selalu terbaru.",
-  "manifestCta": "Buka Manilua",
-  "manifestProviders": "Penyedia",
-  "manifestMore": "dan lainnya",
   "heading": "Toolkit Steam gratis",
   "navFaq": "FAQ",
   "faqTitle": "Pertanyaan umum",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Apa itu skrip Lua dan manifest?",
-      "a": "Skrip Lua dan manifest depot adalah file yang digunakan SteamTools untuk menambahkan dan memperbarui game. Anda bisa mendapatkannya gratis di Manilua (manilua.steamtools.app), yang mengumpulkan beberapa penyedia di satu tempat."
+      "a": "Skrip Lua dan manifest depot adalah file yang digunakan SteamTools untuk menambahkan dan memperbarui game. Anda bisa mendapatkannya gratis di ManiLua (manilua.steamtools.app), yang mengumpulkan beberapa penyedia di satu tempat."
     },
     {
       "q": "Sistem apa saja yang didukung SteamTools?",
@@ -109,32 +104,49 @@
       "text": "Membersihkan cache, mengatur ulang folder yang rusak, dan memulai ulang Steam, dengan setiap langkah ditampilkan saat berjalan."
     }
   ],
-  "installTitle": "Tempel tautan.",
-  "installTitleMuted": "SteamTools mengurus sisanya.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua adalah SteamTools di web.",
+  "maniluaTitleMuted": "File sebuah game, di browser Anda.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) memberi Anda file yang dibutuhkan SteamTools untuk menambahkan game, tanpa membuka aplikasi. Ini juga akun SteamTools Anda: masuk di sana dengan Discord, dan unduhan harian gratis Anda juga berlaku di aplikasi.",
+  "maniluaSteps": [
     {
-      "title": "Tempel AppID atau tautan toko",
-      "text": "Tautan toko, tautan steam://, dan AppID biasa semuanya bisa."
+      "title": "Cari game",
+      "text": "Ketik namanya atau tempel AppID-nya."
     },
     {
-      "title": "Manifest diambil",
-      "text": "SteamTools mengambil skrip Lua dan manifest depot dari para penyedianya."
+      "title": "Pilih sumber",
+      "text": "SteamTools adalah bawaan. DepotBox, Hubcap, dan Ryuu juga tersedia."
     },
     {
-      "title": "Mulai ulang Steam",
-      "text": "Game sudah ada di pustaka Anda, siap diunduh seperti game lainnya."
+      "title": "Unduh filenya",
+      "text": "Manifest dalam satu zip, atau skrip Lua. Gratis setiap hari dengan akun Discord."
     }
   ],
-  "demoTitle": "Instal game",
-  "demoField": "AppID atau tautan toko Steam",
-  "demoButton": "Instal",
-  "demoSteps": [
-    "Mencari game",
-    "Mengambil manifest",
-    "Menginstal file",
-    "Memulai ulang Steam"
+  "maniluaCta": "Buka ManiLua",
+  "filesTitle": "Yang menambahkan game ke Steam",
+  "files": [
+    {
+      "title": "Skrip Lua",
+      "text": "Skrip yang dibaca SteamTools: AppID game, depot-nya, dan kunci dekripsinya."
+    },
+    {
+      "title": "Manifest depot",
+      "text": "Daftar semua file dalam satu build game."
+    }
   ],
-  "demoDone": "Ditambahkan ke pustaka Anda",
+  "filesFoot": "SteamTools membaca keduanya. Lalu Steam mengunduh game seperti game lainnya.",
+  "apiTitle": "Bangun alat Anda sendiri dengan API SteamTools.",
+  "apiTitleMuted": "Semua yang menjalankan SteamTools, dengan satu kunci.",
+  "apiText": "Aplikasi SteamTools dan ManiLua berjalan di atasnya. Beli kunci dan dapatkan manifest, skrip Lua, perbaikan game, dan daftar game yang sama untuk aplikasi, bot, atau situs Anda sendiri.",
+  "apiCta": "Beli akses API",
+  "apiKeyNote": "Setiap permintaan mengirim kunci Anda di header x-api-key.",
+  "apiItems": [
+    "Manifest depot sebuah game, dalam satu zip.",
+    "Skrip Lua game, dengan kunci depot-nya.",
+    "Cari 150.000+ game berdasarkan nama.",
+    "Periksa apakah game tersedia sebelum mengunduhnya.",
+    "Daftar perbaikan game. /api/fixes/download mengirim satu.",
+    "Gambar sampul game."
+  ],
   "alsoTitle": "Ringan, cepat, dan milik Anda.",
   "alsoTitleMuted": "Detail yang membuatnya terasa pas.",
   "also": [

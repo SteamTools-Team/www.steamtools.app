@@ -41,11 +41,6 @@
   "platformsTitle": "Téléchargez pour votre système.",
   "recommended": "Recommandé pour vous",
   "versionLabel": "Version",
-  "manifestTitle": "Manifests Steam gratuits pour SteamTools",
-  "manifestText": "Récupérez les scripts Lua et les manifests de dépôts de n’importe quel jeu depuis plusieurs fournisseurs, au même endroit. Gratuit, rapide et toujours à jour.",
-  "manifestCta": "Ouvrir Manilua",
-  "manifestProviders": "Fournisseurs",
-  "manifestMore": "et plus",
   "heading": "Kit Steam gratuit",
   "navFaq": "FAQ",
   "faqTitle": "Questions fréquentes",
@@ -68,7 +63,7 @@
     },
     {
       "q": "Que sont les scripts Lua et les manifests ?",
-      "a": "Les scripts Lua et les manifests de dépôts sont les fichiers que SteamTools utilise pour ajouter et mettre à jour des jeux. Vous pouvez les obtenir gratuitement sur Manilua (manilua.steamtools.app), qui réunit plusieurs fournisseurs au même endroit."
+      "a": "Les scripts Lua et les manifests de dépôts sont les fichiers que SteamTools utilise pour ajouter et mettre à jour des jeux. Vous pouvez les obtenir gratuitement sur ManiLua (manilua.steamtools.app), qui réunit plusieurs fournisseurs au même endroit."
     },
     {
       "q": "Quels systèmes SteamTools prend‑il en charge ?",
@@ -109,32 +104,49 @@
       "text": "Vide les caches, réinitialise les dossiers corrompus et redémarre Steam, en affichant chaque étape en direct."
     }
   ],
-  "installTitle": "Collez un lien.",
-  "installTitleMuted": "SteamTools s’occupe du reste.",
-  "installSteps": [
+  "maniluaTitle": "ManiLua, c’est SteamTools sur le web.",
+  "maniluaTitleMuted": "Les fichiers d’un jeu, dans votre navigateur.",
+  "maniluaText": "ManiLua (manilua.steamtools.app) vous donne les fichiers dont SteamTools a besoin pour ajouter un jeu, sans ouvrir l’application. C’est aussi votre compte SteamTools : connectez-vous avec Discord, et vos téléchargements gratuits du jour comptent aussi dans l’application.",
+  "maniluaSteps": [
     {
-      "title": "Collez un AppID ou un lien de la boutique",
-      "text": "Liens de la boutique, liens steam:// ou simple AppID : tout fonctionne."
+      "title": "Cherchez un jeu",
+      "text": "Tapez son nom ou collez son AppID."
     },
     {
-      "title": "Récupération des manifests",
-      "text": "SteamTools récupère le script Lua et les manifests de dépôts auprès de ses fournisseurs."
+      "title": "Choisissez une source",
+      "text": "SteamTools par défaut. DepotBox, Hubcap et Ryuu sont aussi là."
     },
     {
-      "title": "Redémarrez Steam",
-      "text": "Le jeu est dans votre bibliothèque, prêt à être téléchargé comme n’importe quel autre."
+      "title": "Téléchargez les fichiers",
+      "text": "Les manifests en un seul zip, ou le script Lua. Gratuit chaque jour avec un compte Discord."
     }
   ],
-  "demoTitle": "Installer un jeu",
-  "demoField": "AppID ou lien de la boutique Steam",
-  "demoButton": "Installer",
-  "demoSteps": [
-    "Recherche du jeu",
-    "Récupération des manifests",
-    "Installation des fichiers",
-    "Redémarrage de Steam"
+  "maniluaCta": "Ouvrir ManiLua",
+  "filesTitle": "Ce qui ajoute un jeu à Steam",
+  "files": [
+    {
+      "title": "Script Lua",
+      "text": "Le script que lit SteamTools : l’AppID du jeu, ses dépôts et leurs clés de déchiffrement."
+    },
+    {
+      "title": "Manifest de dépôt",
+      "text": "La liste de tous les fichiers d’une version du jeu."
+    }
   ],
-  "demoDone": "Ajouté à votre bibliothèque",
+  "filesFoot": "SteamTools lit les deux. Steam télécharge ensuite le jeu comme n’importe quel autre.",
+  "apiTitle": "Créez votre propre outil sur l’API SteamTools.",
+  "apiTitleMuted": "Tout ce qui fait tourner SteamTools, derrière une clé.",
+  "apiText": "L’application SteamTools et ManiLua tournent dessus. Achetez une clé et obtenez les mêmes manifests, scripts Lua, correctifs et liste de jeux pour votre propre application, bot ou site.",
+  "apiCta": "Acheter un accès",
+  "apiKeyNote": "Chaque requête envoie votre clé dans l’en-tête x-api-key.",
+  "apiItems": [
+    "Les manifests de dépôts d’un jeu, en un seul zip.",
+    "Le script Lua du jeu, avec ses clés de dépôts.",
+    "Cherchez parmi 150 000+ jeux par leur nom.",
+    "Vérifiez qu’un jeu est disponible avant de le télécharger.",
+    "La liste des correctifs. /api/fixes/download en envoie un.",
+    "L’image de couverture du jeu."
+  ],
   "alsoTitle": "Léger, rapide et à vous.",
   "alsoTitleMuted": "Les détails qui font la différence.",
   "also": [
