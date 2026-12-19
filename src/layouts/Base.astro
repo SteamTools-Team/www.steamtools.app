@@ -172,6 +172,20 @@ const jsonLd = canonical && {
           <a class="icon-btn" href={links.discord} target="_blank" rel="noopener noreferrer" aria-label={t.discordLabel}>
             <Icon name="discord" />
           </a>
+          <details class="nav-menu">
+            <summary aria-label="Menu"><Icon name="menu" /></summary>
+            <nav class="nav-menu-panel" aria-label="Primary">
+              <a href={`${home ? '' : homeHref}#features`}>{t.navFeatures}</a>
+              <a href={`${home ? '' : homeHref}#download`}>{t.download}</a>
+              <a href={`${home ? '' : homeHref}#faq`}>{t.navFaq}</a>
+              <a href={links.manifest} target="_blank" rel="noopener">Manifest<Icon name="external" /></a>
+              <a href={links.shop} target="_blank" rel="noopener">Premium<Icon name="external" /></a>
+              <div class="nav-menu-social">
+                <a href={links.github} target="_blank" rel="noopener noreferrer"><Icon name="github" />GitHub</a>
+                <a href={links.discord} target="_blank" rel="noopener noreferrer"><Icon name="discord" />Discord</a>
+              </div>
+            </nav>
+          </details>
           <a class="btn btn-primary btn-sm nav-download" href={home ? '#download' : `${homeHref}#download`}>
             {t.download}
             <span class="mono" data-os-only="windows" data-version="windows">v{versions.windows}</span>
@@ -240,9 +254,20 @@ const jsonLd = canonical && {
           try { localStorage.setItem('l', a.dataset.locale!); } catch {}
         });
       });
+      // Close the open menus on an outside click; the page menu also closes once a link is chosen.
       document.addEventListener('click', (e) => {
-        const menu = document.querySelector<HTMLDetailsElement>('.lang-menu[open]');
-        if (menu && !menu.contains(e.target as Node)) menu.open = false;
+        document.querySelectorAll<HTMLDetailsElement>('.lang-menu[open], .nav-menu[open]').forEach((menu) => {
+          if (!menu.contains(e.target as Node)) menu.open = false;
+        });
+      });
+      document.querySelectorAll<HTMLAnchorElement>('.nav-menu-panel a').forEach((a) => {
+        a.addEventListener('click', () => { a.closest('details')!.open = false; });
+      });
+      // Opening one menu closes the other.
+      document.querySelectorAll<HTMLDetailsElement>('.lang-menu, .nav-menu').forEach((d) => {
+        d.addEventListener('toggle', () => {
+          if (d.open) document.querySelectorAll<HTMLDetailsElement>('.lang-menu[open], .nav-menu[open]').forEach((o) => { if (o !== d) o.open = false; });
+        });
       });
     </script>
   </body>

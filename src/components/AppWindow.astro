@@ -18,7 +18,7 @@ interface Props {
   class?: string;
 }
 
-const { src, alt, priority = false, sizes = '(min-width: 1240px) 1200px, (min-width: 761px) 100vw, 170vw', class: cls } = Astro.props;
+const { src, alt, priority = false, sizes = '(min-width: 1240px) 1200px, 100vw', class: cls } = Astro.props;
 ---
 <figure class:list={['app-window', cls]}>
   <Image
