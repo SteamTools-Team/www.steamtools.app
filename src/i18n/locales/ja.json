@@ -41,6 +41,7 @@
   "platformsTitle": "お使いのシステム用にダウンロード。",
   "recommended": "おすすめ",
   "versionLabel": "バージョン",
+  "macRequirement": "Apple シリコン、macOS 13 以降",
   "heading": "無料の Steam ツールキット",
   "navFaq": "よくある質問",
   "faqTitle": "よくある質問",
@@ -62,12 +63,16 @@
       "a": "お使いのシステム用の SteamTools をダウンロードして起動するだけで、インストールは不要です。"
     },
     {
+      "q": "Mac に SteamTools をインストールするには？",
+      "a": "DMG を開き、SteamTools を「アプリケーション」にドラッグします。SteamTools はまだ Apple の公証を受けていないため、初回は macOS に「壊れている」と表示されることがあります。ターミナルで xattr -dr com.apple.quarantine /Applications/SteamTools.app を一度実行してから、もう一度開いてください。"
+    },
+    {
       "q": "Lua スクリプトとマニフェストとは？",
       "a": "Lua スクリプトとデポマニフェストは、SteamTools がゲームを追加・更新するために使うファイルです。複数のプロバイダーをまとめた ManiLua（manilua.steamtools.app）で無料で入手できます。"
     },
     {
       "q": "SteamTools はどのシステムに対応していますか？",
-      "a": "SteamTools は Windows と Linux に対応しています。"
+      "a": "SteamTools は Windows、Linux、macOS に対応しています。Mac 版には Apple シリコン（M1 以降）と macOS 13 以降が必要です。"
     },
     {
       "q": "サポートを受けたり、バグを報告したりするには？",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "ビルドは GitHub でホストされています",
   "faqHelp": "解決しない場合は Discord で質問してください。",
   "ctaTitle": "Steam があれば、すぐに使えます。",
-  "ctaText": "Windows と Linux で無料で使えます。",
+  "ctaText": "Windows、Linux、macOS で無料で使えます。",
   "footProduct": "製品",
   "footCommunity": "コミュニティ",
   "footLanguage": "言語"

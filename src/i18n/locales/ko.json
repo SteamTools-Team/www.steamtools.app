@@ -41,6 +41,7 @@
   "platformsTitle": "사용 중인 시스템에 맞게 다운로드하세요.",
   "recommended": "추천",
   "versionLabel": "버전",
+  "macRequirement": "Apple 실리콘, macOS 13 이상",
   "heading": "무료 Steam 툴킷",
   "navFaq": "FAQ",
   "faqTitle": "자주 묻는 질문",
@@ -62,12 +63,16 @@
       "a": "사용 중인 시스템용 SteamTools를 다운로드해 실행하면 됩니다. 설치는 필요 없습니다."
     },
     {
+      "q": "Mac에 SteamTools를 설치하려면 어떻게 하나요?",
+      "a": "DMG를 열고 SteamTools를 응용 프로그램 폴더로 드래그하세요. SteamTools는 아직 Apple의 공증을 받지 않아 처음 실행할 때 macOS가 손상되었다고 표시할 수 있습니다. 터미널에서 xattr -dr com.apple.quarantine /Applications/SteamTools.app 명령을 한 번 실행한 뒤 다시 여세요."
+    },
+    {
       "q": "Lua 스크립트와 매니페스트란 무엇인가요?",
       "a": "Lua 스크립트와 디포 매니페스트는 SteamTools가 게임을 추가하고 업데이트할 때 사용하는 파일입니다. 여러 프로바이더를 한곳에 모은 ManiLua(manilua.steamtools.app)에서 무료로 받을 수 있습니다."
     },
     {
       "q": "SteamTools는 어떤 시스템을 지원하나요?",
-      "a": "SteamTools는 Windows와 Linux에서 사용할 수 있습니다."
+      "a": "SteamTools는 Windows, Linux, macOS에서 사용할 수 있습니다. Mac 버전은 Apple 실리콘(M1 이상)과 macOS 13 이상이 필요합니다."
     },
     {
       "q": "도움을 받거나 버그를 신고하려면 어떻게 하나요?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "빌드는 GitHub에서 호스팅됩니다",
   "faqHelp": "아직 해결되지 않았나요? Discord에서 물어보세요.",
   "ctaTitle": "Steam만 있으면 바로 시작.",
-  "ctaText": "Windows와 Linux에서 무료로 사용하세요.",
+  "ctaText": "Windows, Linux, macOS에서 무료로 사용하세요.",
   "footProduct": "제품",
   "footCommunity": "커뮤니티",
   "footLanguage": "언어"

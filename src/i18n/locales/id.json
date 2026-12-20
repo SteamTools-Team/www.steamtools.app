@@ -41,6 +41,7 @@
   "platformsTitle": "Unduh untuk sistem Anda.",
   "recommended": "Direkomendasikan untuk Anda",
   "versionLabel": "Versi",
+  "macRequirement": "Apple Silicon, macOS 13 atau lebih baru",
   "heading": "Toolkit Steam gratis",
   "navFaq": "FAQ",
   "faqTitle": "Pertanyaan umum",
@@ -62,12 +63,16 @@
       "a": "Unduh SteamTools untuk sistem Anda lalu jalankan — tidak perlu instalasi."
     },
     {
+      "q": "Bagaimana cara memasang SteamTools di Mac?",
+      "a": "Buka DMG lalu seret SteamTools ke Applications. SteamTools belum dinotarisasi oleh Apple, jadi saat pertama kali macOS bisa menyebutnya rusak: jalankan xattr -dr com.apple.quarantine /Applications/SteamTools.app sekali di Terminal, lalu buka lagi."
+    },
+    {
       "q": "Apa itu skrip Lua dan manifest?",
       "a": "Skrip Lua dan manifest depot adalah file yang digunakan SteamTools untuk menambahkan dan memperbarui game. Anda bisa mendapatkannya gratis di ManiLua (manilua.steamtools.app), yang mengumpulkan beberapa penyedia di satu tempat."
     },
     {
       "q": "Sistem apa saja yang didukung SteamTools?",
-      "a": "SteamTools tersedia untuk Windows dan Linux."
+      "a": "SteamTools tersedia untuk Windows, Linux, dan macOS. Versi Mac membutuhkan Apple Silicon (M1 atau lebih baru) dan macOS 13 atau lebih baru."
     },
     {
       "q": "Bagaimana cara mendapatkan bantuan atau melaporkan bug?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "Build dihosting di GitHub",
   "faqHelp": "Masih buntu? Tanyakan di Discord.",
   "ctaTitle": "Siap kapan pun Steam siap.",
-  "ctaText": "Gratis untuk Windows dan Linux.",
+  "ctaText": "Gratis untuk Windows, Linux, dan macOS.",
   "footProduct": "Produk",
   "footCommunity": "Komunitas",
   "footLanguage": "Bahasa"

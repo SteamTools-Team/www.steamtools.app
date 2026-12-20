@@ -8,7 +8,7 @@ import wall from '../assets/bg/wall.webp';
 import wallPortrait from '../assets/bg/wall-portrait.webp';
 import Icon from '../components/Icon.astro';
 import { defaultLocale, getTranslation, locales, type Locale } from '../i18n';
-import { configUrl, discordInvite, getRelease, links, platforms } from '../site';
+import { configUrl, discordInvite, getRelease, links, osList, platforms } from '../site';
 
 interface Props {
   title: string;
@@ -60,7 +60,7 @@ const jsonLd = canonical && {
       description,
       image: ogImage,
       applicationCategory: 'UtilitiesApplication',
-      operatingSystem: 'Windows, Linux',
+      operatingSystem: 'Windows, Linux, macOS',
       softwareVersion: versions.windows,
       ...(date && { dateModified: date }),
       downloadUrl: platforms.windows.url,
@@ -77,11 +77,10 @@ const jsonLd = canonical && {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <script is:inline>
-      // OS detection before first paint: <html data-os="windows|linux">.
-      // macOS gets the Linux build (no dedicated macOS binary).
+      // OS detection before first paint: <html data-os="windows|linux|macos">.
       (function () {
         var p = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent || '').toLowerCase();
-        document.documentElement.dataset.os = /linux|mac|x11|cros/.test(p) && !/android/.test(p) ? 'linux' : 'windows';
+        document.documentElement.dataset.os = /mac/.test(p) ? 'macos' : /linux|x11|cros/.test(p) && !/android/.test(p) ? 'linux' : 'windows';
         // Enables the scroll-reveal states; if the motion script never runs, reveal everything anyway.
         var html = document.documentElement;
         html.classList.add('js');
@@ -188,8 +187,7 @@ const jsonLd = canonical && {
           </details>
           <a class="btn btn-primary btn-sm nav-download" href={home ? '#download' : `${homeHref}#download`}>
             {t.download}
-            <span class="mono" data-os-only="windows" data-version="windows">v{versions.windows}</span>
-            <span class="mono" data-os-only="linux" data-version="linux">v{versions.linux}</span>
+            {osList.map((os) => <span class="mono" data-os-only={os} data-version={os}>v{versions[os]}</span>)}
           </a>
         </div>
       </div>
@@ -234,9 +232,12 @@ const jsonLd = canonical && {
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (cfg) {
           if (!cfg) return;
+          // Same as cleanVersion (site.ts): "2.90.3-l" / "2.92.2-m" -> the number alone.
+          var clean = function (s) { return (s || '').replace(/-(linux|macos|l|m)$/i, ''); };
           var v = {
-            windows: cfg.version,
-            linux: (cfg['version-linux'] || cfg.version || '').replace(/-linux$/i, ''),
+            windows: clean(cfg.version),
+            linux: clean(cfg['version-linux'] || cfg.version),
+            macos: clean(cfg['version-macos'] || cfg.version),
           };
           document.querySelectorAll('[data-version]').forEach(function (el) {
             var val = v[el.dataset.version];

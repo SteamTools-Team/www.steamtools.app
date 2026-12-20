@@ -41,6 +41,7 @@
   "platformsTitle": "Sisteminiz için indirin.",
   "recommended": "Sizin için önerilen",
   "versionLabel": "Sürüm",
+  "macRequirement": "Apple Silicon, macOS 13 veya üstü",
   "heading": "Ücretsiz Steam araç takımı",
   "navFaq": "SSS",
   "faqTitle": "Sık sorulan sorular",
@@ -62,12 +63,16 @@
       "a": "Sisteminize uygun SteamTools'u indirip çalıştırın; kurulum gerekmez."
     },
     {
+      "q": "SteamTools'u Mac'e nasıl kurarım?",
+      "a": "DMG'yi açın ve SteamTools'u Uygulamalar klasörüne sürükleyin. SteamTools henüz Apple tarafından notarize edilmedi, bu yüzden ilk açılışta macOS uygulamanın hasarlı olduğunu söyleyebilir: Terminal'de bir kez xattr -dr com.apple.quarantine /Applications/SteamTools.app komutunu çalıştırın, sonra uygulamayı yeniden açın."
+    },
+    {
       "q": "Lua betikleri ve manifestler nedir?",
       "a": "Lua betikleri ve depot manifestleri, SteamTools'un oyun eklemek ve güncellemek için kullandığı dosyalardır. Bunları birden fazla sağlayıcıyı tek yerde toplayan ManiLua'dan (manilua.steamtools.app) ücretsiz alabilirsiniz."
     },
     {
       "q": "SteamTools hangi sistemleri destekler?",
-      "a": "SteamTools, Windows ve Linux için kullanılabilir."
+      "a": "SteamTools, Windows, Linux ve macOS için kullanılabilir. Mac sürümü Apple Silicon (M1 veya üstü) ve macOS 13 veya üstü gerektirir."
     },
     {
       "q": "Nasıl yardım alırım veya hata bildiririm?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "Yapılar GitHub'da barındırılır",
   "faqHelp": "Hâlâ takıldınız mı? Discord'da sorun.",
   "ctaTitle": "Steam hazır olduğunda hazır.",
-  "ctaText": "Windows ve Linux için ücretsiz.",
+  "ctaText": "Windows, Linux ve macOS için ücretsiz.",
   "footProduct": "Ürün",
   "footCommunity": "Topluluk",
   "footLanguage": "Dil"

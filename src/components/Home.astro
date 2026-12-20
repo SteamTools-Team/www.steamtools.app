@@ -10,7 +10,7 @@ import shotRepair from '../assets/shots/repair.webp';
 import AppWindow from './AppWindow.astro';
 import Icon from './Icon.astro';
 import { getTranslation, type Locale } from '../i18n';
-import { getRelease, links, platforms, releaseDateApi, type Os } from '../site';
+import { getRelease, links, osList, platforms, releaseDateApi, type Os } from '../site';
 
 interface Props {
   locale: Locale;
@@ -38,8 +38,7 @@ const faqJsonLd = {
   })),
 };
 
-const osList: Os[] = ['windows', 'linux'];
-const osIcon = { windows: 'windows', linux: 'terminal' } as const;
+const osIcon = { windows: 'windows', linux: 'linux', macos: 'apple' } as const;
 const downloadFor = (os: Os) => t.downloadFor.replace('{os}', platforms[os].name);
 
 /** Tour: one screenshot per entry of t.tour, same order. */
@@ -222,6 +221,7 @@ const demoFiles = [`${demoApp.appid}.lua`, '1245621_3804862317402758811.manifest
             <span>{t.versionLabel} <span class="mono" data-version={os}>v{versions[os]}</span></span>
             <span class="mono">{platforms[os].file}</span>
             <span>{size(os)}</span>
+            {os === 'macos' && <span>{t.macRequirement}</span>}
           </p>
           <a class="btn platform-btn" href={platforms[os].url} download={platforms[os].file}>
             <Icon name="download" />

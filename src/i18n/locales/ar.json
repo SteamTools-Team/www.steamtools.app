@@ -41,6 +41,7 @@
   "platformsTitle": "حمّل الإصدار المناسب لنظامك.",
   "recommended": "موصى به لك",
   "versionLabel": "الإصدار",
+  "macRequirement": "Apple Silicon، macOS 13 أو أحدث",
   "heading": "مجموعة أدوات Steam مجانية",
   "navFaq": "الأسئلة الشائعة",
   "faqTitle": "الأسئلة الشائعة",
@@ -62,12 +63,16 @@
       "a": "حمّل SteamTools لنظامك وشغّله، فلا حاجة إلى تثبيت."
     },
     {
+      "q": "كيف أثبّت SteamTools على Mac؟",
+      "a": "افتح ملف DMG واسحب SteamTools إلى مجلد Applications. لم توثّق Apple تطبيق SteamTools بعد، لذا قد يقول macOS في المرة الأولى إنه تالف: شغّل الأمر xattr -dr com.apple.quarantine /Applications/SteamTools.app مرة واحدة في Terminal، ثم افتحه من جديد."
+    },
+    {
       "q": "ما هي سكربتات Lua وملفات Manifest؟",
       "a": "سكربتات Lua وملفات Manifest للمستودعات هي الملفات التي يستخدمها SteamTools لإضافة الألعاب وتحديثها. يمكنك الحصول عليها مجانًا من ManiLua (manilua.steamtools.app) الذي يجمع عدة مزوّدين في مكان واحد."
     },
     {
       "q": "ما الأنظمة التي يدعمها SteamTools؟",
-      "a": "يتوفر SteamTools لنظامي Windows وLinux."
+      "a": "يتوفر SteamTools لأنظمة Windows وLinux وmacOS. تتطلب نسخة Mac شريحة Apple Silicon (M1 أو أحدث) ونظام macOS 13 أو أحدث."
     },
     {
       "q": "كيف أحصل على المساعدة أو أبلّغ عن خطأ؟",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "الإصدارات مستضافة على GitHub",
   "faqHelp": "ما زلت تواجه مشكلة؟ اسأل على Discord.",
   "ctaTitle": "جاهز متى كان Steam جاهزًا.",
-  "ctaText": "مجاني على Windows وLinux.",
+  "ctaText": "مجاني على Windows وLinux وmacOS.",
   "footProduct": "المنتج",
   "footCommunity": "المجتمع",
   "footLanguage": "اللغة"

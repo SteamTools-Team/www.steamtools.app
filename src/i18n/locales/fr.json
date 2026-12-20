@@ -41,6 +41,7 @@
   "platformsTitle": "Téléchargez pour votre système.",
   "recommended": "Recommandé pour vous",
   "versionLabel": "Version",
+  "macRequirement": "Apple Silicon, macOS 13 ou plus récent",
   "heading": "Kit Steam gratuit",
   "navFaq": "FAQ",
   "faqTitle": "Questions fréquentes",
@@ -62,12 +63,16 @@
       "a": "Téléchargez SteamTools pour votre système et lancez-le : aucune installation n’est nécessaire."
     },
     {
+      "q": "Comment installer SteamTools sur Mac ?",
+      "a": "Ouvrez le DMG et glissez SteamTools dans Applications. SteamTools n’est pas encore notarisé par Apple : la première fois, macOS peut indiquer qu’il est endommagé. Lancez une fois xattr -dr com.apple.quarantine /Applications/SteamTools.app dans le Terminal, puis rouvrez SteamTools."
+    },
+    {
       "q": "Que sont les scripts Lua et les manifests ?",
       "a": "Les scripts Lua et les manifests de dépôts sont les fichiers que SteamTools utilise pour ajouter et mettre à jour des jeux. Vous pouvez les obtenir gratuitement sur ManiLua (manilua.steamtools.app), qui réunit plusieurs fournisseurs au même endroit."
     },
     {
       "q": "Quels systèmes SteamTools prend‑il en charge ?",
-      "a": "SteamTools est disponible sur Windows et Linux."
+      "a": "SteamTools est disponible sur Windows, Linux et macOS. La version Mac demande une puce Apple Silicon (M1 ou plus récente) et macOS 13 ou plus récent."
     },
     {
       "q": "Comment obtenir de l’aide ou signaler un bug ?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "Les builds sont hébergés sur GitHub",
   "faqHelp": "Toujours bloqué ? Demandez sur Discord.",
   "ctaTitle": "Prêt dès que Steam l’est.",
-  "ctaText": "Gratuit pour Windows et Linux.",
+  "ctaText": "Gratuit pour Windows, Linux et macOS.",
   "footProduct": "Produit",
   "footCommunity": "Communauté",
   "footLanguage": "Langue"

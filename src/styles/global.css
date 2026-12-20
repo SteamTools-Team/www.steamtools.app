@@ -167,9 +167,10 @@ p { text-wrap: pretty; }
 }
 .skip:focus { top: 12px; }
 
-/* OS-specific content (html[data-os] is set in <head>) */
+/* OS-specific content (html[data-os] is set in <head>; without it, Windows) */
 html:not([data-os="linux"]) [data-os-only="linux"],
-html[data-os="linux"] [data-os-only="windows"] { display: none !important; }
+html:not([data-os="macos"]) [data-os-only="macos"],
+html:is([data-os="linux"], [data-os="macos"]) [data-os-only="windows"] { display: none !important; }
 
 /* ── Buttons ─────────────────────────────────────────────────── */
 .btn {
@@ -741,7 +742,7 @@ html.js [data-hero-in].is-in, html.js .app-toast.is-in { animation: none; opacit
 .also-item p { margin-top: var(--sp-1); color: var(--text-2); font-size: var(--fs-sm); }
 
 /* ── Download ────────────────────────────────────────────────── */
-.platforms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); }
+.platforms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
 .platform {
   position: relative;
   display: flex;
@@ -786,21 +787,45 @@ html.js [data-hero-in].is-in, html.js .app-toast.is-in { animation: none; opacit
 }
 .platform-btn:hover { background: rgb(255 255 255 / 0.07); box-shadow: inset 0 0 0 1px var(--rim-strong), var(--highlight); }
 /* The visitor's system: ring, badge, primary button */
-html:not([data-os="linux"]) .platform[data-platform="windows"],
-html[data-os="linux"] .platform[data-platform="linux"] {
+html:not([data-os="linux"], [data-os="macos"]) .platform[data-platform="windows"],
+html[data-os="linux"] .platform[data-platform="linux"],
+html[data-os="macos"] .platform[data-platform="macos"] {
   background: linear-gradient(180deg, rgb(110 95 216 / 0.07), rgb(110 95 216 / 0) 60%), var(--surface);
   box-shadow: inset 0 0 0 1px var(--accent-ring), var(--highlight);
 }
-html:not([data-os="linux"]) .platform[data-platform="windows"] .platform-badge,
-html[data-os="linux"] .platform[data-platform="linux"] .platform-badge { display: inline-flex; }
-html:not([data-os="linux"]) .platform[data-platform="windows"] .platform-btn,
-html[data-os="linux"] .platform[data-platform="linux"] .platform-btn {
+html:not([data-os="linux"], [data-os="macos"]) .platform[data-platform="windows"] .platform-badge,
+html[data-os="linux"] .platform[data-platform="linux"] .platform-badge,
+html[data-os="macos"] .platform[data-platform="macos"] .platform-badge { display: inline-flex; }
+html:not([data-os="linux"], [data-os="macos"]) .platform[data-platform="windows"] .platform-btn,
+html[data-os="linux"] .platform[data-platform="linux"] .platform-btn,
+html[data-os="macos"] .platform[data-platform="macos"] .platform-btn {
   background: var(--accent);
   color: #fff;
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 8px 24px -12px rgb(110 95 216 / 0.9);
 }
-html:not([data-os="linux"]) .platform[data-platform="windows"] .platform-btn:hover,
-html[data-os="linux"] .platform[data-platform="linux"] .platform-btn:hover { background: var(--accent-hover); }
+html:not([data-os="linux"], [data-os="macos"]) .platform[data-platform="windows"] .platform-btn:hover,
+html[data-os="linux"] .platform[data-platform="linux"] .platform-btn:hover,
+html[data-os="macos"] .platform[data-platform="macos"] .platform-btn:hover { background: var(--accent-hover); }
+/* Tablets: three columns are too narrow, so one row per platform
+   (logo | name + details | button). Phones go back to stacked cards (760px block). */
+@media (min-width: 761px) and (max-width: 1080px) {
+  .platforms { grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); }
+  .platform {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "logo name btn" "logo meta btn";
+    align-items: center;
+    column-gap: var(--sp-5);
+    row-gap: 2px;
+    padding: var(--sp-5) var(--sp-6);
+  }
+  .platform-top { display: contents; }
+  .platform-logo { grid-area: logo; }
+  .platform h3 { grid-area: name; font-size: 1.25rem; }
+  .platform-badge { grid-area: name; justify-self: end; }
+  .platform-meta { grid-area: meta; margin: 0; }
+  .platform-btn { grid-area: btn; margin: 0; align-self: center; }
+}
 
 .download-note {
   display: flex;

@@ -41,6 +41,7 @@
   "platformsTitle": "अपने सिस्टम के लिए डाउनलोड करें।",
   "recommended": "आपके लिए अनुशंसित",
   "versionLabel": "संस्करण",
+  "macRequirement": "Apple Silicon, macOS 13 या नया",
   "heading": "मुफ़्त Steam टूलकिट",
   "navFaq": "FAQ",
   "faqTitle": "अक्सर पूछे जाने वाले सवाल",
@@ -62,12 +63,16 @@
       "a": "अपने सिस्टम के लिए SteamTools डाउनलोड करें और चलाएँ — इंस्टॉलेशन की ज़रूरत नहीं है।"
     },
     {
+      "q": "Mac पर SteamTools कैसे इंस्टॉल करें?",
+      "a": "DMG खोलें और SteamTools को Applications में खींचें। SteamTools अभी Apple से notarized नहीं है, इसलिए पहली बार macOS इसे खराब (damaged) बता सकता है: Terminal में एक बार xattr -dr com.apple.quarantine /Applications/SteamTools.app चलाएँ, फिर इसे दोबारा खोलें।"
+    },
+    {
       "q": "Lua स्क्रिप्ट और मैनिफेस्ट क्या हैं?",
       "a": "Lua स्क्रिप्ट और डिपो मैनिफेस्ट वे फ़ाइलें हैं जिनसे SteamTools गेम जोड़ता और अपडेट करता है। आप इन्हें ManiLua (manilua.steamtools.app) से मुफ़्त पा सकते हैं, जहाँ कई प्रदाता एक ही जगह मिलते हैं।"
     },
     {
       "q": "SteamTools किन सिस्टम पर चलता है?",
-      "a": "SteamTools Windows और Linux के लिए उपलब्ध है।"
+      "a": "SteamTools Windows, Linux और macOS के लिए उपलब्ध है। Mac वर्शन के लिए Apple Silicon (M1 या नया) और macOS 13 या नया ज़रूरी है।"
     },
     {
       "q": "मदद कैसे पाएँ या बग की रिपोर्ट कैसे करें?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "बिल्ड GitHub पर होस्ट किए जाते हैं",
   "faqHelp": "अब भी अटके हैं? Discord पर पूछें।",
   "ctaTitle": "Steam तैयार, तो यह भी तैयार।",
-  "ctaText": "Windows और Linux के लिए मुफ़्त।",
+  "ctaText": "Windows, Linux और macOS के लिए मुफ़्त।",
   "footProduct": "प्रोडक्ट",
   "footCommunity": "कम्युनिटी",
   "footLanguage": "भाषा"

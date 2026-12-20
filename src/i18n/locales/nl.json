@@ -41,6 +41,7 @@
   "platformsTitle": "Download voor jouw systeem.",
   "recommended": "Aanbevolen voor jou",
   "versionLabel": "Versie",
+  "macRequirement": "Apple Silicon, macOS 13 of nieuwer",
   "heading": "Gratis Steam-toolkit",
   "navFaq": "FAQ",
   "faqTitle": "Veelgestelde vragen",
@@ -62,12 +63,16 @@
       "a": "Download SteamTools voor je systeem en start het: installeren is niet nodig."
     },
     {
+      "q": "Hoe installeer ik SteamTools op een Mac?",
+      "a": "Open de DMG en sleep SteamTools naar Apps. SteamTools is nog niet door Apple genotariseerd, dus de eerste keer kan macOS zeggen dat de app beschadigd is: voer één keer xattr -dr com.apple.quarantine /Applications/SteamTools.app uit in Terminal en open de app opnieuw."
+    },
+    {
       "q": "Wat zijn Lua-scripts en manifests?",
       "a": "Lua-scripts en depot-manifests zijn de bestanden die SteamTools gebruikt om games toe te voegen en bij te werken. Je haalt ze gratis op ManiLua (manilua.steamtools.app), dat meerdere providers op één plek bundelt."
     },
     {
       "q": "Welke systemen ondersteunt SteamTools?",
-      "a": "SteamTools is beschikbaar voor Windows en Linux."
+      "a": "SteamTools is beschikbaar voor Windows, Linux en macOS. De Mac-versie heeft Apple Silicon (M1 of nieuwer) en macOS 13 of nieuwer nodig."
     },
     {
       "q": "Hoe krijg ik hulp of meld ik een bug?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "Builds worden gehost op GitHub",
   "faqHelp": "Kom je er niet uit? Vraag het op Discord.",
   "ctaTitle": "Klaar wanneer Steam dat is.",
-  "ctaText": "Gratis voor Windows en Linux.",
+  "ctaText": "Gratis voor Windows, Linux en macOS.",
   "footProduct": "Product",
   "footCommunity": "Community",
   "footLanguage": "Taal"

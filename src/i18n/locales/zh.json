@@ -41,6 +41,7 @@
   "platformsTitle": "下载适合你系统的版本。",
   "recommended": "为你推荐",
   "versionLabel": "版本",
+  "macRequirement": "Apple 芯片，macOS 13 或更高版本",
   "heading": "免费 Steam 工具包",
   "navFaq": "常见问题",
   "faqTitle": "常见问题",
@@ -62,12 +63,16 @@
       "a": "下载适合你系统的 SteamTools 并直接运行，无需安装。"
     },
     {
+      "q": "如何在 Mac 上安装 SteamTools？",
+      "a": "打开 DMG，把 SteamTools 拖到“应用程序”。SteamTools 还没有经过 Apple 公证，所以第一次打开时 macOS 可能提示它已损坏：在“终端”中运行一次 xattr -dr com.apple.quarantine /Applications/SteamTools.app，然后重新打开。"
+    },
+    {
       "q": "什么是 Lua 脚本和清单？",
       "a": "Lua 脚本和存储库清单是 SteamTools 用来添加和更新游戏的文件。你可以在 ManiLua（manilua.steamtools.app）免费获取，它汇集了多个提供源。"
     },
     {
       "q": "SteamTools 支持哪些系统？",
-      "a": "SteamTools 支持 Windows 和 Linux。"
+      "a": "SteamTools 支持 Windows、Linux 和 macOS。Mac 版需要 Apple 芯片（M1 或更新）和 macOS 13 或更高版本。"
     },
     {
       "q": "如何获取帮助或反馈问题？",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "构建托管于 GitHub",
   "faqHelp": "还有问题？到 Discord 提问。",
   "ctaTitle": "Steam 一启动，随时可用。",
-  "ctaText": "免费，支持 Windows 和 Linux。",
+  "ctaText": "免费，支持 Windows、Linux 和 macOS。",
   "footProduct": "产品",
   "footCommunity": "社区",
   "footLanguage": "语言"

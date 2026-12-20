@@ -41,6 +41,7 @@
   "platformsTitle": "Tải xuống cho hệ thống của bạn.",
   "recommended": "Đề xuất cho bạn",
   "versionLabel": "Phiên bản",
+  "macRequirement": "Apple Silicon, macOS 13 trở lên",
   "heading": "Bộ công cụ Steam miễn phí",
   "navFaq": "FAQ",
   "faqTitle": "Câu hỏi thường gặp",
@@ -62,12 +63,16 @@
       "a": "Tải SteamTools cho hệ điều hành của bạn và chạy — không cần cài đặt."
     },
     {
+      "q": "Cài SteamTools trên Mac thế nào?",
+      "a": "Mở tệp DMG và kéo SteamTools vào Applications. SteamTools chưa được Apple công chứng, nên lần đầu macOS có thể báo ứng dụng bị hỏng: chạy xattr -dr com.apple.quarantine /Applications/SteamTools.app một lần trong Terminal rồi mở lại."
+    },
+    {
       "q": "Script Lua và manifest là gì?",
       "a": "Script Lua và manifest kho là các tệp SteamTools dùng để thêm và cập nhật game. Bạn có thể lấy miễn phí trên ManiLua (manilua.steamtools.app), nơi tập hợp nhiều nhà cung cấp."
     },
     {
       "q": "SteamTools hỗ trợ hệ điều hành nào?",
-      "a": "SteamTools có cho Windows và Linux."
+      "a": "SteamTools có cho Windows, Linux và macOS. Bản Mac cần Apple Silicon (M1 trở lên) và macOS 13 trở lên."
     },
     {
       "q": "Làm sao để được hỗ trợ hoặc báo lỗi?",
@@ -163,7 +168,7 @@
   "hostedOnGithub": "Bản dựng được lưu trên GitHub",
   "faqHelp": "Vẫn gặp khó? Hỏi trên Discord.",
   "ctaTitle": "Sẵn sàng khi Steam sẵn sàng.",
-  "ctaText": "Miễn phí cho Windows và Linux.",
+  "ctaText": "Miễn phí cho Windows, Linux và macOS.",
   "footProduct": "Sản phẩm",
   "footCommunity": "Cộng đồng",
   "footLanguage": "Ngôn ngữ"
